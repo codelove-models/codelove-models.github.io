@@ -1,0 +1,39 @@
+1:"$Sreact.fragment"
+2:I[36145,["/_next/static/chunks/1qi_v_ez25zoa.js","/_next/static/chunks/2l7o0sufhjrf7.js"],"default"]
+3:I[8628,["/_next/static/chunks/1qi_v_ez25zoa.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[8628,["/_next/static/chunks/1qi_v_ez25zoa.js"],"ViewportBoundary"]
+9:I[8628,["/_next/static/chunks/1qi_v_ez25zoa.js"],"MetadataBoundary"]
+7:X
+1e:X
+1e:C
+0:{"buildId":"qSPoXB0eeNB_fjcXHp-G5","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto max-w-6xl px-4 pt-6 sm:px-6 sm:pt-10","children":["$","$L2",null,{"site":"models.codelove.in","siteName":"3D Models","subtitle":"Request rigged characters, cars, animals or props, report GLB/GLTF viewer issues, or share Scene Builder ideas. Replies from Gowtham appear right here.","topics":["Model Request","Rigging & Animations","GLB Viewer","Scene Builder","License / Credit"],"placeholder":"Which 3D model or pack would you like added, or how did a model work in Blender / Three.js / Unity?","theme":"dark","accent":"#7c3aed","accentInk":"#ffffff"}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l7o0sufhjrf7.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#07070b"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Community Messages — 3D Model Requests & Feedback | models.codelove.in"}],["$","meta","1",{"name":"description","content":"Request new free GLB/GLTF 3D models, report rigging or texture issues, or share Scene Builder feedback for models.codelove.in."}],["$","meta","2",{"name":"application-name","content":"models.codelove.in"}],["$","link","3",{"rel":"author","href":"https://gowtham.codelove.in"}],["$","meta","4",{"name":"author","content":"Gowtham"}],["$","link","5",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","6",{"name":"keywords","content":"CodeLove 3D models,codelove models,free 3D models,free 3D models download,free 3D models for Blender,free 3D models for Unity,game ready 3D models,3D models for commercial use,free GLB download,Sketchfab alternative,free 3D characters,rigged 3D characters,rigged 3D models,free GLB models,free 3D models GLB,free glb 3d models,glb animations free,glb characters free,free glb characters,free gltf models,gltf models free,open source glb models,glTF models,3D avatars,game characters,VR avatars,three.js models,3D people,3D animals,character animations,MIT license 3D models,CC0 3D models,free car 3D models,car glb file free download,free building 3D models,building glb,free furniture 3D models,free tree 3D models,tree glb model,kratos ps2 model,soldier.glb,gaming 3d models,james webb space telescope 3d model free download,submillimeter wave astronomy satellite,low poly 3D models,free 3D assets,free game assets,3D models for Godot,models.codelove.in"}],["$","meta","7",{"name":"creator","content":"Gowtham"}],["$","meta","8",{"name":"publisher","content":"models.codelove.in"}],["$","meta","9",{"name":"robots","content":"index, follow"}],["$","meta","10",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","11",{"name":"category","content":"technology"}],["$","meta","12",{"name":"google-adsense-account","content":"ca-pub-1282068947061740"}],["$","link","13",{"rel":"canonical","href":"https://models.codelove.in/community/"}],["$","meta","14",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","15",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","16",{"name":"apple-mobile-web-app-title","content":"3D Models"}],["$","meta","17",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","18",{"property":"og:title","content":"Community Messages — 3D Model Requests & Feedback | models.codelove.in"}],["$","meta","19",{"property":"og:description","content":"Request new free GLB/GLTF 3D models, report rigging or texture issues, or share Scene Builder feedback for models.codelove.in."}],"$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19"]}]}]}],"$L1a"]}],"isPartial":"$@1b","staleTime":"$7","varyParams":null},{"rsc":"$L1c","isPartial":"$@1d","staleTime":"$7","varyParams":"$1e"}],"isUpgradeableISRFallback":false,"a":"$@1f","rootVaryParams":null,"needsRuntimeRequest":"$@20"}
+21:I[87953,["/_next/static/chunks/1qi_v_ez25zoa.js"],"IconMark"]
+22:I[2462,["/_next/static/chunks/1qi_v_ez25zoa.js"],"default"]
+23:I[5497,["/_next/static/chunks/1qi_v_ez25zoa.js"],"default"]
+5:null
+a:["$","meta","20",{"property":"og:url","content":"https://models.codelove.in/community/"}]
+b:["$","meta","21",{"property":"og:site_name","content":"models.codelove.in"}]
+c:["$","meta","22",{"property":"og:locale","content":"en_US"}]
+d:["$","meta","23",{"property":"og:image","content":"https://models.codelove.in/og/default.jpg"}]
+e:["$","meta","24",{"property":"og:image:width","content":"1200"}]
+f:["$","meta","25",{"property":"og:image:height","content":"630"}]
+10:["$","meta","26",{"property":"og:image:alt","content":"models.codelove.in — free rigged 3D characters"}]
+11:["$","meta","27",{"property":"og:type","content":"website"}]
+12:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+13:["$","meta","29",{"name":"twitter:title","content":"Community Messages — 3D Model Requests & Feedback | models.codelove.in"}]
+14:["$","meta","30",{"name":"twitter:description","content":"Request new free GLB/GLTF 3D models, report rigging or texture issues, or share Scene Builder feedback for models.codelove.in."}]
+15:["$","meta","31",{"name":"twitter:image","content":"https://models.codelove.in/og/default.jpg"}]
+16:["$","link","32",{"rel":"icon","href":"/favicon.ico?favicon.2ycytq-wh5o3e.ico","sizes":"48x48","type":"image/x-icon"}]
+17:["$","link","33",{"rel":"icon","href":"/icon.svg?icon.0zwekves3wh5t.svg","sizes":"any","type":"image/svg+xml"}]
+18:["$","link","34",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.116x6odbjk4dn.png","sizes":"180x180","type":"image/png"}]
+19:["$","$L21","35",{}]
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1c:["$","$1","c",{"children":[null,["$","$L22",null,{"parallelRouterKey":"children","template":["$","$L23",null,{}]}]]}]
+20:true
+7:300
+7:C
+1f:0
+1d:"$undefined"
+6:"$undefined"
+1b:"$undefined"
