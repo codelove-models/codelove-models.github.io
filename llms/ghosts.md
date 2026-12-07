@@ -1,6 +1,6 @@
 # Ghosts — 11 free 3D models (Ghosts)
 
-> Part of models.codelove.in (https://models.codelove.in/), 6,792 free 3D models. License: CC BY 4.0 — Credit the author (named on the model page, in the file and in ATTRIBUTION.txt) when you use or share it; CC0 1.0 — public domain — No attribution required; CC BY-ND 4.0 — Credit the author (named on the model page, in the file and in ATTRIBUTION.txt) when you use or share it, and share only unmodified copies.
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC BY 4.0 — Credit the author (named on the model page, in the file and in ATTRIBUTION.txt) when you use or share it; CC0 1.0 — public domain — No attribution required; CC BY-ND 4.0 — Credit the author (named on the model page, in the file and in ATTRIBUTION.txt) when you use or share it, and share only unmodified copies.
 
 - Collection page: https://models.codelove.in/models/collection/ghosts/
 - Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/ghosts.json)

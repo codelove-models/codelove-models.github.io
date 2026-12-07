@@ -1,0 +1,140 @@
+# House Interior — 123 free 3D models (Furniture)
+
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC0 1.0 — public domain — No attribution required.
+
+- Collection page: https://models.codelove.in/models/collection/q-house-interior/
+- Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/q-house-interior.json)
+- Every collection: https://models.codelove.in/llms.txt
+
+- Format: glTF 2.0 binary (.glb), one file per model with textures embedded, compressed with EXT_meshopt_compression and EXT_texture_webp. three.js (GLTFLoader + MeshoptDecoder; drei's useGLTF sets this up) and Babylon.js load them directly; other engines need meshopt support or a decompressed copy.
+- Size is the bounding box (width × height × depth) in glTF units, which are metres by the glTF spec; models are Y-up. A few imported models are not to real-world scale, so scale them to fit.
+- Rigged humans use a Biped skeleton (root bone Bip01; the child characters use Bip02). The 20 animation clips (10 motions: idle, look around, talk, thoughtful, wave, cheer, clap, dance, walk, run) are separate skeleton-only .glb files in a female (f_) and a male (m_) set: load a character and a clip from its set, then play the clip with THREE.AnimationMixer — the bone names match.
+- Each .glb carries its license and credit in the glTF asset block (asset.copyright, asset.extras).
+
+Each line: name and model page — .glb URL · triangles · size · file size, then notes. Total 1.1 MB.
+
+## Models
+
+- [Bathroom Bathtub](https://models.codelove.in/models/q-house-interior-bathroom-bathtub/) — https://models.codelove.in/library/q-house-interior/bathroom-bathtub.glb · 248 tris · 1.61×1.26×3.9 · 6 KB
+- [Bathroom Mirror1](https://models.codelove.in/models/q-house-interior-bathroom-mirror1/) — https://models.codelove.in/library/q-house-interior/bathroom-mirror1.glb · 76 tris · 0.65×0.93×0.1 · 5 KB
+- [Bathroom Mirror2](https://models.codelove.in/models/q-house-interior-bathroom-mirror2/) — https://models.codelove.in/library/q-house-interior/bathroom-mirror2.glb · 92 tris · 0.54×0.77×0.04 · 5 KB
+- [Bathroom Shower1](https://models.codelove.in/models/q-house-interior-bathroom-shower1/) — https://models.codelove.in/library/q-house-interior/bathroom-shower1.glb · 652 tris · 1.9×3.55×1.89 · 15 KB
+- [Bathroom Sink](https://models.codelove.in/models/q-house-interior-bathroom-sink/) — https://models.codelove.in/library/q-house-interior/bathroom-sink.glb · 350 tris · 1.39×1.45×0.81 · 8 KB
+- [Bathroom Toilet](https://models.codelove.in/models/q-house-interior-bathroom-toilet/) — https://models.codelove.in/library/q-house-interior/bathroom-toilet.glb · 402 tris · 1.2×1.9×1.69 · 7 KB
+- [Bathroom Toilet Paper](https://models.codelove.in/models/q-house-interior-bathroom-toilet-paper/) — https://models.codelove.in/library/q-house-interior/bathroom-toilet-paper.glb · 276 tris · 0.3×0.34×0.17 · 8 KB
+- [Bathroom Toilet Paper Pile](https://models.codelove.in/models/q-house-interior-bathroom-toilet-paper-pile/) — https://models.codelove.in/library/q-house-interior/bathroom-toilet-paper-pile.glb · 384 tris · 0.33×0.38×0.35 · 7 KB
+- [Bathroom Toilet2](https://models.codelove.in/models/q-house-interior-bathroom-toilet2/) — https://models.codelove.in/library/q-house-interior/bathroom-toilet2.glb · 334 tris · 1.11×1.01×1.54 · 6 KB
+- [Bathroom Towel](https://models.codelove.in/models/q-house-interior-bathroom-towel/) — https://models.codelove.in/library/q-house-interior/bathroom-towel.glb · 192 tris · 1.19×0.65×0.16 · 7 KB
+- [Bathroom Washing Machine](https://models.codelove.in/models/q-house-interior-bathroom-washing-machine/) — https://models.codelove.in/library/q-house-interior/bathroom-washing-machine.glb · 304 tris · 1.29×1.47×1.32 · 9 KB
+- [Bed Bunk](https://models.codelove.in/models/q-house-interior-bed-bunk/) — https://models.codelove.in/library/q-house-interior/bed-bunk.glb · 960 tris · 2.17×3.03×4 · 14 KB
+- [Bed King](https://models.codelove.in/models/q-house-interior-bed-king/) — https://models.codelove.in/library/q-house-interior/bed-king.glb · 676 tris · 3.06×1.22×3.95 · 13 KB
+- [Bed Single](https://models.codelove.in/models/q-house-interior-bed-single/) — https://models.codelove.in/library/q-house-interior/bed-single.glb · 536 tris · 1.98×1.35×3.94 · 12 KB
+- [Bookshelf](https://models.codelove.in/models/q-house-interior-bookshelf/) — https://models.codelove.in/library/q-house-interior/bookshelf.glb · 120 tris · 2.32×4.44×0.76 · 4 KB
+- [Carpet 1](https://models.codelove.in/models/q-house-interior-carpet-1/) — https://models.codelove.in/library/q-house-interior/carpet-1.glb · 108 tris · 2.13×0.04×3.09 · 5 KB
+- [Carpet 2](https://models.codelove.in/models/q-house-interior-carpet-2/) — https://models.codelove.in/library/q-house-interior/carpet-2.glb · 98 tris · 3.09×0.04×3.18 · 5 KB
+- [Carpet Round](https://models.codelove.in/models/q-house-interior-carpet-round/) — https://models.codelove.in/library/q-house-interior/carpet-round.glb · 128 tris · 2.49×0.02×2.53 · 5 KB
+- [Chair 1](https://models.codelove.in/models/q-house-interior-chair-1/) — https://models.codelove.in/library/q-house-interior/chair-1.glb · 216 tris · 0.76×1.77×0.82 · 6 KB
+- [Chair 2](https://models.codelove.in/models/q-house-interior-chair-2/) — https://models.codelove.in/library/q-house-interior/chair-2.glb · 352 tris · 0.76×1.69×0.82 · 9 KB
+- [Chair 3](https://models.codelove.in/models/q-house-interior-chair-3/) — https://models.codelove.in/library/q-house-interior/chair-3.glb · 428 tris · 0.76×1.69×0.84 · 10 KB
+- [Chair 4](https://models.codelove.in/models/q-house-interior-chair-4/) — https://models.codelove.in/library/q-house-interior/chair-4.glb · 264 tris · 0.76×1.77×0.82 · 6 KB
+- [Column Round1](https://models.codelove.in/models/q-house-interior-column-round1/) — https://models.codelove.in/library/q-house-interior/column-round1.glb · 332 tris · 1.4×1.77×1.47 · 6 KB
+- [Column Round2](https://models.codelove.in/models/q-house-interior-column-round2/) — https://models.codelove.in/library/q-house-interior/column-round2.glb · 556 tris · 1.4×4×1.47 · 7 KB
+- [Column Round3](https://models.codelove.in/models/q-house-interior-column-round3/) — https://models.codelove.in/library/q-house-interior/column-round3.glb · 556 tris · 1.4×5.43×1.47 · 7 KB
+- [Column Square Big](https://models.codelove.in/models/q-house-interior-column-square-big/) — https://models.codelove.in/library/q-house-interior/column-square-big.glb · 180 tris · 0.91×4.16×0.91 · 5 KB
+- [Column Square Small](https://models.codelove.in/models/q-house-interior-column-square-small/) — https://models.codelove.in/library/q-house-interior/column-square-small.glb · 148 tris · 0.91×2.45×0.91 · 5 KB
+- [Couch L](https://models.codelove.in/models/q-house-interior-couch-l/) — https://models.codelove.in/library/q-house-interior/couch-l.glb · 1,423 tris · 5.61×2.26×4.33 · 14 KB
+- [Couch Large1](https://models.codelove.in/models/q-house-interior-couch-large1/) — https://models.codelove.in/library/q-house-interior/couch-large1.glb · 1,460 tris · 5.47×2.11×1.99 · 14 KB
+- [Couch Large2](https://models.codelove.in/models/q-house-interior-couch-large2/) — https://models.codelove.in/library/q-house-interior/couch-large2.glb · 1,327 tris · 5.19×2.11×1.99 · 16 KB
+- [Couch Large3](https://models.codelove.in/models/q-house-interior-couch-large3/) — https://models.codelove.in/library/q-house-interior/couch-large3.glb · 1,297 tris · 7.08×1.09×3.02 · 14 KB
+- [Couch Medium1](https://models.codelove.in/models/q-house-interior-couch-medium1/) — https://models.codelove.in/library/q-house-interior/couch-medium1.glb · 1,012 tris · 4.69×1.91×2.2 · 11 KB
+- [Couch Medium2](https://models.codelove.in/models/q-house-interior-couch-medium2/) — https://models.codelove.in/library/q-house-interior/couch-medium2.glb · 919 tris · 4.52×1.96×2 · 11 KB
+- [Couch Small1](https://models.codelove.in/models/q-house-interior-couch-small1/) — https://models.codelove.in/library/q-house-interior/couch-small1.glb · 852 tris · 2.88×1.91×2.2 · 10 KB
+- [Couch Small2](https://models.codelove.in/models/q-house-interior-couch-small2/) — https://models.codelove.in/library/q-house-interior/couch-small2.glb · 466 tris · 2.11×1.27×1.99 · 8 KB
+- [Curtains Double](https://models.codelove.in/models/q-house-interior-curtains-double/) — https://models.codelove.in/library/q-house-interior/curtains-double.glb · 320 tris · 3.47×4.34×0.48 · 7 KB
+- [Curtains Single](https://models.codelove.in/models/q-house-interior-curtains-single/) — https://models.codelove.in/library/q-house-interior/curtains-single.glb · 208 tris · 1.63×4.34×0.48 · 6 KB
+- [Door 1](https://models.codelove.in/models/q-house-interior-door-1/) — https://models.codelove.in/library/q-house-interior/door-1.glb · 456 tris · 1.74×4.19×0.42 · 9 KB
+- [Door 2](https://models.codelove.in/models/q-house-interior-door-2/) — https://models.codelove.in/library/q-house-interior/door-2.glb · 456 tris · 1.74×4.2×0.42 · 9 KB
+- [Door 3](https://models.codelove.in/models/q-house-interior-door-3/) — https://models.codelove.in/library/q-house-interior/door-3.glb · 856 tris · 1.74×4.19×0.42 · 10 KB
+- [Door 4](https://models.codelove.in/models/q-house-interior-door-4/) — https://models.codelove.in/library/q-house-interior/door-4.glb · 920 tris · 1.74×4.2×0.42 · 14 KB
+- [Door 5](https://models.codelove.in/models/q-house-interior-door-5/) — https://models.codelove.in/library/q-house-interior/door-5.glb · 1,224 tris · 1.74×4.2×0.42 · 20 KB
+- [Door 6](https://models.codelove.in/models/q-house-interior-door-6/) — https://models.codelove.in/library/q-house-interior/door-6.glb · 832 tris · 1.74×4.2×0.42 · 14 KB
+- [Door 7](https://models.codelove.in/models/q-house-interior-door-7/) — https://models.codelove.in/library/q-house-interior/door-7.glb · 172 tris · 1.74×4.2×0.42 · 6 KB
+- [Door 8](https://models.codelove.in/models/q-house-interior-door-8/) — https://models.codelove.in/library/q-house-interior/door-8.glb · 2,568 tris · 1.74×4.2×0.44 · 21 KB
+- [Door 9](https://models.codelove.in/models/q-house-interior-door-9/) — https://models.codelove.in/library/q-house-interior/door-9.glb · 920 tris · 1.74×4.2×0.42 · 15 KB
+- [Door Double](https://models.codelove.in/models/q-house-interior-door-double/) — https://models.codelove.in/library/q-house-interior/door-double.glb · 1,720 tris · 3.48×4.19×0.43 · 19 KB
+- [Drawer 1](https://models.codelove.in/models/q-house-interior-drawer-1/) — https://models.codelove.in/library/q-house-interior/drawer-1.glb · 404 tris · 2.79×1.35×1.12 · 9 KB
+- [Drawer 2](https://models.codelove.in/models/q-house-interior-drawer-2/) — https://models.codelove.in/library/q-house-interior/drawer-2.glb · 436 tris · 4.04×1.3×1.12 · 9 KB
+- [Drawer 3](https://models.codelove.in/models/q-house-interior-drawer-3/) — https://models.codelove.in/library/q-house-interior/drawer-3.glb · 604 tris · 4.15×1.58×1.34 · 12 KB
+- [Drawer 4](https://models.codelove.in/models/q-house-interior-drawer-4/) — https://models.codelove.in/library/q-house-interior/drawer-4.glb · 464 tris · 2.79×2.07×1.12 · 9 KB
+- [Drawer 5](https://models.codelove.in/models/q-house-interior-drawer-5/) — https://models.codelove.in/library/q-house-interior/drawer-5.glb · 352 tris · 2.79×1.33×1.15 · 9 KB
+- [Fireplace](https://models.codelove.in/models/q-house-interior-fireplace/) — https://models.codelove.in/library/q-house-interior/fireplace.glb · 360 tris · 3.25×2.56×1.16 · 7 KB
+- [Fork](https://models.codelove.in/models/q-house-interior-fork/) — https://models.codelove.in/library/q-house-interior/fork.glb · 188 tris · 0.04×0.01×0.4 · 5 KB
+- [Houseplant 1](https://models.codelove.in/models/q-house-interior-houseplant-1/) — https://models.codelove.in/library/q-house-interior/houseplant-1.glb · 245 tris · 0.77×0.72×0.69 · 7 KB
+- [Houseplant 2](https://models.codelove.in/models/q-house-interior-houseplant-2/) — https://models.codelove.in/library/q-house-interior/houseplant-2.glb · 324 tris · 0.25×0.39×0.25 · 11 KB
+- [Houseplant 3](https://models.codelove.in/models/q-house-interior-houseplant-3/) — https://models.codelove.in/library/q-house-interior/houseplant-3.glb · 412 tris · 0.34×0.84×0.34 · 12 KB
+- [Houseplant 4](https://models.codelove.in/models/q-house-interior-houseplant-4/) — https://models.codelove.in/library/q-house-interior/houseplant-4.glb · 316 tris · 0.34×0.93×0.34 · 8 KB
+- [Houseplant 5](https://models.codelove.in/models/q-house-interior-houseplant-5/) — https://models.codelove.in/library/q-house-interior/houseplant-5.glb · 492 tris · 0.51×0.42×0.53 · 12 KB
+- [Houseplant 6](https://models.codelove.in/models/q-house-interior-houseplant-6/) — https://models.codelove.in/library/q-house-interior/houseplant-6.glb · 652 tris · 1.04×0.96×1.05 · 14 KB
+- [Houseplant 7](https://models.codelove.in/models/q-house-interior-houseplant-7/) — https://models.codelove.in/library/q-house-interior/houseplant-7.glb · 449 tris · 1.17×0.88×1.22 · 10 KB
+- [Houseplant 8](https://models.codelove.in/models/q-house-interior-houseplant-8/) — https://models.codelove.in/library/q-house-interior/houseplant-8.glb · 310 tris · 0.52×1.56×0.52 · 10 KB
+- [Kitchen 1Drawers](https://models.codelove.in/models/q-house-interior-kitchen-1drawers/) — https://models.codelove.in/library/q-house-interior/kitchen-1drawers.glb · 84 tris · 1.01×1.61×1.12 · 6 KB
+- [Kitchen 2Drawers](https://models.codelove.in/models/q-house-interior-kitchen-2drawers/) — https://models.codelove.in/library/q-house-interior/kitchen-2drawers.glb · 148 tris · 1.01×1.63×1.12 · 7 KB
+- [Kitchen 3Drawers](https://models.codelove.in/models/q-house-interior-kitchen-3drawers/) — https://models.codelove.in/library/q-house-interior/kitchen-3drawers.glb · 212 tris · 1.01×1.63×1.12 · 7 KB
+- [Kitchen Cabinet Small](https://models.codelove.in/models/q-house-interior-kitchen-cabinet-small/) — https://models.codelove.in/library/q-house-interior/kitchen-cabinet-small.glb · 68 tris · 0.86×0.95×1.07 · 5 KB
+- [Kitchen Cabinet1](https://models.codelove.in/models/q-house-interior-kitchen-cabinet1/) — https://models.codelove.in/library/q-house-interior/kitchen-cabinet1.glb · 68 tris · 1.01×1.57×1.07 · 5 KB
+- [Kitchen Cabinet2](https://models.codelove.in/models/q-house-interior-kitchen-cabinet2/) — https://models.codelove.in/library/q-house-interior/kitchen-cabinet2.glb · 68 tris · 1.01×1.57×1.07 · 5 KB
+- [Kitchen Fridge](https://models.codelove.in/models/q-house-interior-kitchen-fridge/) — https://models.codelove.in/library/q-house-interior/kitchen-fridge.glb · 404 tris · 1.3×3.31×1.3 · 8 KB
+- [Kitchen Oven](https://models.codelove.in/models/q-house-interior-kitchen-oven/) — https://models.codelove.in/library/q-house-interior/kitchen-oven.glb · 524 tris · 1.01×1.62×1.12 · 14 KB
+- [Kitchen Oven Large](https://models.codelove.in/models/q-house-interior-kitchen-oven-large/) — https://models.codelove.in/library/q-house-interior/kitchen-oven-large.glb · 528 tris · 1.17×1.59×1.07 · 12 KB
+- [Kitchen Sink](https://models.codelove.in/models/q-house-interior-kitchen-sink/) — https://models.codelove.in/library/q-house-interior/kitchen-sink.glb · 444 tris · 1.01×1.92×1.12 · 12 KB
+- [Knife](https://models.codelove.in/models/q-house-interior-knife/) — https://models.codelove.in/library/q-house-interior/knife.glb · 112 tris · 0.04×0.01×0.42 · 4 KB
+- [Light Ceiling Single](https://models.codelove.in/models/q-house-interior-light-ceiling-single/) — https://models.codelove.in/library/q-house-interior/light-ceiling-single.glb · 232 tris · 0.26×0.48×0.28 · 7 KB
+- [Light Ceiling1](https://models.codelove.in/models/q-house-interior-light-ceiling1/) — https://models.codelove.in/library/q-house-interior/light-ceiling1.glb · 269 tris · 0.44×0.82×0.44 · 7 KB
+- [Light Ceiling2](https://models.codelove.in/models/q-house-interior-light-ceiling2/) — https://models.codelove.in/library/q-house-interior/light-ceiling2.glb · 196 tris · 0.36×1.01×0.36 · 7 KB
+- [Light Ceiling3](https://models.codelove.in/models/q-house-interior-light-ceiling3/) — https://models.codelove.in/library/q-house-interior/light-ceiling3.glb · 820 tris · 0.54×0.68×0.54 · 12 KB
+- [Light Ceiling4](https://models.codelove.in/models/q-house-interior-light-ceiling4/) — https://models.codelove.in/library/q-house-interior/light-ceiling4.glb · 820 tris · 0.78×1.3×0.78 · 12 KB
+- [Light Ceiling5](https://models.codelove.in/models/q-house-interior-light-ceiling5/) — https://models.codelove.in/library/q-house-interior/light-ceiling5.glb · 116 tris · 0.53×0.14×0.56 · 5 KB
+- [Light Ceiling6](https://models.codelove.in/models/q-house-interior-light-ceiling6/) — https://models.codelove.in/library/q-house-interior/light-ceiling6.glb · 112 tris · 0.53×0.13×0.56 · 5 KB
+- [Light Chandelier](https://models.codelove.in/models/q-house-interior-light-chandelier/) — https://models.codelove.in/library/q-house-interior/light-chandelier.glb · 972 tris · 0.81×0.52×0.81 · 12 KB
+- [Light Cube](https://models.codelove.in/models/q-house-interior-light-cube/) — https://models.codelove.in/library/q-house-interior/light-cube.glb · 368 tris · 0.56×1.03×0.56 · 12 KB
+- [Light Cube2](https://models.codelove.in/models/q-house-interior-light-cube2/) — https://models.codelove.in/library/q-house-interior/light-cube2.glb · 444 tris · 0.55×0.92×0.64 · 13 KB
+- [Light Desk](https://models.codelove.in/models/q-house-interior-light-desk/) — https://models.codelove.in/library/q-house-interior/light-desk.glb · 356 tris · 0.25×0.57×0.45 · 8 KB
+- [Light Floor1](https://models.codelove.in/models/q-house-interior-light-floor1/) — https://models.codelove.in/library/q-house-interior/light-floor1.glb · 226 tris · 0.28×1.6×0.29 · 7 KB
+- [Light Floor2](https://models.codelove.in/models/q-house-interior-light-floor2/) — https://models.codelove.in/library/q-house-interior/light-floor2.glb · 276 tris · 0.31×0.76×0.33 · 6 KB
+- [Light Floor3](https://models.codelove.in/models/q-house-interior-light-floor3/) — https://models.codelove.in/library/q-house-interior/light-floor3.glb · 244 tris · 0.4×0.89×0.42 · 6 KB
+- [Light Floor4](https://models.codelove.in/models/q-house-interior-light-floor4/) — https://models.codelove.in/library/q-house-interior/light-floor4.glb · 244 tris · 0.35×0.76×0.35 · 6 KB
+- [Light Icosahedron](https://models.codelove.in/models/q-house-interior-light-icosahedron/) — https://models.codelove.in/library/q-house-interior/light-icosahedron.glb · 1,220 tris · 0.5×0.88×0.48 · 24 KB
+- [Light Icosahedron2](https://models.codelove.in/models/q-house-interior-light-icosahedron2/) — https://models.codelove.in/library/q-house-interior/light-icosahedron2.glb · 3,596 tris · 1.63×0.88×0.5 · 59 KB
+- [Light Small](https://models.codelove.in/models/q-house-interior-light-small/) — https://models.codelove.in/library/q-house-interior/light-small.glb · 116 tris · 0.15×0.11×0.16 · 5 KB
+- [Light Stand1](https://models.codelove.in/models/q-house-interior-light-stand1/) — https://models.codelove.in/library/q-house-interior/light-stand1.glb · 244 tris · 0.77×2.99×0.81 · 6 KB
+- [Light Stand2](https://models.codelove.in/models/q-house-interior-light-stand2/) — https://models.codelove.in/library/q-house-interior/light-stand2.glb · 244 tris · 0.68×2.94×0.68 · 6 KB
+- [Night Stand 1](https://models.codelove.in/models/q-house-interior-night-stand-1/) — https://models.codelove.in/library/q-house-interior/night-stand-1.glb · 172 tris · 0.95×0.82×0.95 · 6 KB
+- [Night Stand 2](https://models.codelove.in/models/q-house-interior-night-stand-2/) — https://models.codelove.in/library/q-house-interior/night-stand-2.glb · 184 tris · 0.95×0.94×0.95 · 6 KB
+- [Night Stand 3](https://models.codelove.in/models/q-house-interior-night-stand-3/) — https://models.codelove.in/library/q-house-interior/night-stand-3.glb · 272 tris · 0.95×0.83×0.95 · 7 KB
+- [Plate 1](https://models.codelove.in/models/q-house-interior-plate-1/) — https://models.codelove.in/library/q-house-interior/plate-1.glb · 136 tris · 0.37×0.03×0.39 · 4 KB
+- [Plate 2](https://models.codelove.in/models/q-house-interior-plate-2/) — https://models.codelove.in/library/q-house-interior/plate-2.glb · 204 tris · 0.35×0.03×0.35 · 4 KB
+- [Plate 3](https://models.codelove.in/models/q-house-interior-plate-3/) — https://models.codelove.in/library/q-house-interior/plate-3.glb · 136 tris · 0.37×0.04×0.39 · 4 KB
+- [Shelf 1](https://models.codelove.in/models/q-house-interior-shelf-1/) — https://models.codelove.in/library/q-house-interior/shelf-1.glb · 96 tris · 0.71×3.17×0.65 · 4 KB
+- [Shelf 2](https://models.codelove.in/models/q-house-interior-shelf-2/) — https://models.codelove.in/library/q-house-interior/shelf-2.glb · 120 tris · 1.12×4.44×0.76 · 4 KB
+- [Shelf Large](https://models.codelove.in/models/q-house-interior-shelf-large/) — https://models.codelove.in/library/q-house-interior/shelf-large.glb · 220 tris · 3.38×4.44×0.76 · 6 KB
+- [Shelf Small1](https://models.codelove.in/models/q-house-interior-shelf-small1/) — https://models.codelove.in/library/q-house-interior/shelf-small1.glb · 132 tris · 1.94×0.58×0.55 · 4 KB
+- [Shelf Small2](https://models.codelove.in/models/q-house-interior-shelf-small2/) — https://models.codelove.in/library/q-house-interior/shelf-small2.glb · 92 tris · 1.04×0.39×0.55 · 4 KB
+- [Shelf Small3](https://models.codelove.in/models/q-house-interior-shelf-small3/) — https://models.codelove.in/library/q-house-interior/shelf-small3.glb · 48 tris · 1.04×0.39×0.55 · 3 KB
+- [Spoon](https://models.codelove.in/models/q-house-interior-spoon/) — https://models.codelove.in/library/q-house-interior/spoon.glb · 128 tris · 0.08×0.02×0.41 · 4 KB
+- [Stool](https://models.codelove.in/models/q-house-interior-stool/) — https://models.codelove.in/library/q-house-interior/stool.glb · 500 tris · 0.68×1.37×0.71 · 9 KB
+- [Table Round Large](https://models.codelove.in/models/q-house-interior-table-round-large/) — https://models.codelove.in/library/q-house-interior/table-round-large.glb · 592 tris · 3.71×1.12×1.94 · 9 KB
+- [Table Round Small](https://models.codelove.in/models/q-house-interior-table-round-small/) — https://models.codelove.in/library/q-house-interior/table-round-small.glb · 592 tris · 1.94×1.15×1.94 · 8 KB
+- [Table Round Small2](https://models.codelove.in/models/q-house-interior-table-round-small2/) — https://models.codelove.in/library/q-house-interior/table-round-small2.glb · 744 tris · 1.94×1.21×1.94 · 10 KB
+- [Trashcan Cylindric](https://models.codelove.in/models/q-house-interior-trashcan-cylindric/) — https://models.codelove.in/library/q-house-interior/trashcan-cylindric.glb · 380 tris · 0.76×1.07×0.76 · 6 KB
+- [Trashcan Green](https://models.codelove.in/models/q-house-interior-trashcan-green/) — https://models.codelove.in/library/q-house-interior/trashcan-green.glb · 739 tris · 1.22×2.21×1.59 · 12 KB
+- [Trashcan Large](https://models.codelove.in/models/q-house-interior-trashcan-large/) — https://models.codelove.in/library/q-house-interior/trashcan-large.glb · 646 tris · 1.22×1.85×1.22 · 9 KB
+- [Trashcan Small1](https://models.codelove.in/models/q-house-interior-trashcan-small1/) — https://models.codelove.in/library/q-house-interior/trashcan-small1.glb · 260 tris · 0.5×0.71×0.31 · 7 KB
+- [Trashcan Small2](https://models.codelove.in/models/q-house-interior-trashcan-small2/) — https://models.codelove.in/library/q-house-interior/trashcan-small2.glb · 432 tris · 0.47×0.56×0.43 · 6 KB
+- [Window Large1](https://models.codelove.in/models/q-house-interior-window-large1/) — https://models.codelove.in/library/q-house-interior/window-large1.glb · 252 tris · 1.83×1.7×0.14 · 6 KB
+- [Window Large2](https://models.codelove.in/models/q-house-interior-window-large2/) — https://models.codelove.in/library/q-house-interior/window-large2.glb · 372 tris · 1.83×1.7×0.14 · 8 KB
+- [Window Round1](https://models.codelove.in/models/q-house-interior-window-round1/) — https://models.codelove.in/library/q-house-interior/window-round1.glb · 122 tris · 0.91×1.55×0.11 · 5 KB
+- [Window Round2](https://models.codelove.in/models/q-house-interior-window-round2/) — https://models.codelove.in/library/q-house-interior/window-round2.glb · 134 tris · 0.91×1.55×0.11 · 5 KB
+- [Window Round3](https://models.codelove.in/models/q-house-interior-window-round3/) — https://models.codelove.in/library/q-house-interior/window-round3.glb · 158 tris · 0.91×1.55×0.11 · 5 KB
+- [Window Small1](https://models.codelove.in/models/q-house-interior-window-small1/) — https://models.codelove.in/library/q-house-interior/window-small1.glb · 112 tris · 0.93×1.24×0.14 · 5 KB
+- [Window Small2](https://models.codelove.in/models/q-house-interior-window-small2/) — https://models.codelove.in/library/q-house-interior/window-small2.glb · 132 tris · 0.93×1.24×0.14 · 5 KB
+- [Window Small3](https://models.codelove.in/models/q-house-interior-window-small3/) — https://models.codelove.in/library/q-house-interior/window-small3.glb · 92 tris · 0.93×1.24×0.14 · 5 KB

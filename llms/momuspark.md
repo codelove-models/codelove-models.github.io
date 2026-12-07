@@ -1,6 +1,6 @@
 # Momus Park — 72 free 3D models (Animals 5, Buildings 9, Furniture 10, Nature 37, Trees 4, Props 7)
 
-> Part of models.codelove.in (https://models.codelove.in/), 6,792 free 3D models. License: CC0 1.0 — public domain — No attribution required.
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC0 1.0 — public domain — No attribution required.
 
 - Collection page: https://models.codelove.in/models/collection/momuspark/
 - Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/momuspark.json)

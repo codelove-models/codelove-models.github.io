@@ -1,0 +1,69 @@
+# Animated Characters — 52 free 3D models (Characters)
+
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC0 1.0 — public domain — No attribution required.
+
+- Collection page: https://models.codelove.in/models/collection/q-animated-characters/
+- Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/q-animated-characters.json)
+- Every collection: https://models.codelove.in/llms.txt
+
+- Format: glTF 2.0 binary (.glb), one file per model with textures embedded, compressed with EXT_meshopt_compression and EXT_texture_webp. three.js (GLTFLoader + MeshoptDecoder; drei's useGLTF sets this up) and Babylon.js load them directly; other engines need meshopt support or a decompressed copy.
+- Size is the bounding box (width × height × depth) in glTF units, which are metres by the glTF spec; models are Y-up. A few imported models are not to real-world scale, so scale them to fit.
+- Rigged humans use a Biped skeleton (root bone Bip01; the child characters use Bip02). The 20 animation clips (10 motions: idle, look around, talk, thoughtful, wave, cheer, clap, dance, walk, run) are separate skeleton-only .glb files in a female (f_) and a male (m_) set: load a character and a clip from its set, then play the clip with THREE.AnimationMixer — the bone names match.
+- Each .glb carries its license and credit in the glTF asset block (asset.copyright, asset.extras).
+
+Each line: name and model page — .glb URL · triangles · size · file size, then notes. Total 10.3 MB.
+
+## Models
+
+- [Base Character](https://models.codelove.in/models/q-animated-characters-base-character/) — https://models.codelove.in/library/q-animated-characters/base-character.glb · 2,104 tris · 3.24×3.15×0.99 · 151 KB · rigged · 11 animations inside
+- [Blue Soldier Female](https://models.codelove.in/models/q-animated-characters-blue-soldier-female/) — https://models.codelove.in/library/q-animated-characters/blue-soldier-female.glb · 7,060 tris · 3.24×3.2×1.42 · 220 KB · rigged · 11 animations inside
+- [Blue Soldier Male](https://models.codelove.in/models/q-animated-characters-blue-soldier-male/) — https://models.codelove.in/library/q-animated-characters/blue-soldier-male.glb · 2,994 tris · 3.24×3.28×1.15 · 177 KB · rigged · 11 animations inside
+- [Casual Bald](https://models.codelove.in/models/q-animated-characters-casual-bald/) — https://models.codelove.in/library/q-animated-characters/casual-bald.glb · 2,312 tris · 3.24×3.15×0.99 · 163 KB · rigged · 11 animations inside
+- [Casual Female](https://models.codelove.in/models/q-animated-characters-casual-female/) — https://models.codelove.in/library/q-animated-characters/casual-female.glb · 6,614 tris · 3.24×3.2×1.53 · 213 KB · rigged · 11 animations inside
+- [Casual Male](https://models.codelove.in/models/q-animated-characters-casual-male/) — https://models.codelove.in/library/q-animated-characters/casual-male.glb · 6,492 tris · 3.24×3.33×1.32 · 210 KB · rigged · 11 animations inside
+- [Casual2 Female](https://models.codelove.in/models/q-animated-characters-casual2-female/) — https://models.codelove.in/library/q-animated-characters/casual2-female.glb · 6,746 tris · 3.24×3.2×1.42 · 213 KB · rigged · 11 animations inside
+- [Casual2 Male](https://models.codelove.in/models/q-animated-characters-casual2-male/) — https://models.codelove.in/library/q-animated-characters/casual2-male.glb · 3,216 tris · 3.24×3.21×1.05 · 176 KB · rigged · 11 animations inside
+- [Casual3 Female](https://models.codelove.in/models/q-animated-characters-casual3-female/) — https://models.codelove.in/library/q-animated-characters/casual3-female.glb · 8,430 tris · 3.24×3.2×1.42 · 231 KB · rigged · 11 animations inside
+- [Casual3 Male](https://models.codelove.in/models/q-animated-characters-casual3-male/) — https://models.codelove.in/library/q-animated-characters/casual3-male.glb · 4,920 tris · 3.24×3.21×1.08 · 194 KB · rigged · 11 animations inside
+- [Chef Female](https://models.codelove.in/models/q-animated-characters-chef-female/) — https://models.codelove.in/library/q-animated-characters/chef-female.glb · 8,754 tris · 3.24×3.2×1.42 · 235 KB · rigged · 11 animations inside
+- [Chef Hat](https://models.codelove.in/models/q-animated-characters-chef-hat/) — https://models.codelove.in/library/q-animated-characters/chef-hat.glb · 3,048 tris · 3.24×3.85×1.1 · 177 KB · rigged · 11 animations inside
+- [Chef Male](https://models.codelove.in/models/q-animated-characters-chef-male/) — https://models.codelove.in/library/q-animated-characters/chef-male.glb · 5,452 tris · 3.24×3.21×1.16 · 201 KB · rigged · 11 animations inside
+- [Cow](https://models.codelove.in/models/q-animated-characters-cow/) — https://models.codelove.in/library/q-animated-characters/cow.glb · 2,332 tris · 3.24×2.91×1.12 · 178 KB · rigged · 11 animations inside
+- [Cowboy Female](https://models.codelove.in/models/q-animated-characters-cowboy-female/) — https://models.codelove.in/library/q-animated-characters/cowboy-female.glb · 6,830 tris · 3.24×3.53×1.53 · 221 KB · rigged · 11 animations inside
+- [Cowboy Hair](https://models.codelove.in/models/q-animated-characters-cowboy-hair/) — https://models.codelove.in/library/q-animated-characters/cowboy-hair.glb · 6,560 tris · 3.24×3.33×1.32 · 216 KB · rigged · 11 animations inside
+- [Cowboy Male](https://models.codelove.in/models/q-animated-characters-cowboy-male/) — https://models.codelove.in/library/q-animated-characters/cowboy-male.glb · 3,176 tris · 3.24×3.52×1.42 · 182 KB · rigged · 11 animations inside
+- [Doctor Female Old](https://models.codelove.in/models/q-animated-characters-doctor-female-old/) — https://models.codelove.in/library/q-animated-characters/doctor-female-old.glb · 6,784 tris · 3.24×3.2×1.42 · 215 KB · rigged · 11 animations inside
+- [Doctor Female Young](https://models.codelove.in/models/q-animated-characters-doctor-female-young/) — https://models.codelove.in/library/q-animated-characters/doctor-female-young.glb · 8,516 tris · 3.24×3.2×1.42 · 231 KB · rigged · 11 animations inside
+- [Doctor Male Old](https://models.codelove.in/models/q-animated-characters-doctor-male-old/) — https://models.codelove.in/library/q-animated-characters/doctor-male-old.glb · 5,006 tris · 3.24×3.21×1.08 · 196 KB · rigged · 11 animations inside
+- [Doctor Male Young](https://models.codelove.in/models/q-animated-characters-doctor-male-young/) — https://models.codelove.in/library/q-animated-characters/doctor-male-young.glb · 6,498 tris · 3.24×3.33×1.32 · 213 KB · rigged · 11 animations inside
+- [Elf](https://models.codelove.in/models/q-animated-characters-elf/) — https://models.codelove.in/library/q-animated-characters/elf.glb · 2,594 tris · 3.24×4.1×1.73 · 173 KB · rigged · 11 animations inside
+- [Goblin Female](https://models.codelove.in/models/q-animated-characters-goblin-female/) — https://models.codelove.in/library/q-animated-characters/goblin-female.glb · 6,966 tris · 3.24×3.2×1.42 · 216 KB · rigged · 11 animations inside
+- [Goblin Male](https://models.codelove.in/models/q-animated-characters-goblin-male/) — https://models.codelove.in/library/q-animated-characters/goblin-male.glb · 2,462 tris · 3.24×3.15×1.01 · 162 KB · rigged · 11 animations inside
+- [Kimono Female](https://models.codelove.in/models/q-animated-characters-kimono-female/) — https://models.codelove.in/library/q-animated-characters/kimono-female.glb · 9,226 tris · 3.24×3.2×1.32 · 237 KB · rigged · 11 animations inside
+- [Kimono Male](https://models.codelove.in/models/q-animated-characters-kimono-male/) — https://models.codelove.in/library/q-animated-characters/kimono-male.glb · 2,540 tris · 3.24×3.34×1.06 · 163 KB · rigged · 11 animations inside
+- [Knight Golden Female](https://models.codelove.in/models/q-animated-characters-knight-golden-female/) — https://models.codelove.in/library/q-animated-characters/knight-golden-female.glb · 6,215 tris · 3.24×3.2×1.53 · 215 KB · rigged · 11 animations inside
+- [Knight Golden Male](https://models.codelove.in/models/q-animated-characters-knight-golden-male/) — https://models.codelove.in/library/q-animated-characters/knight-golden-male.glb · 2,961 tris · 3.24×3.19×1.08 · 179 KB · rigged · 11 animations inside
+- [Knight Male](https://models.codelove.in/models/q-animated-characters-knight-male/) — https://models.codelove.in/library/q-animated-characters/knight-male.glb · 2,989 tris · 3.24×3.59×1.35 · 177 KB · rigged · 11 animations inside
+- [Ninja Female](https://models.codelove.in/models/q-animated-characters-ninja-female/) — https://models.codelove.in/library/q-animated-characters/ninja-female.glb · 7,094 tris · 3.24×3.2×1.53 · 223 KB · rigged · 11 animations inside
+- [Ninja Male](https://models.codelove.in/models/q-animated-characters-ninja-male/) — https://models.codelove.in/library/q-animated-characters/ninja-male.glb · 2,720 tris · 3.24×3.16×0.95 · 175 KB · rigged · 11 animations inside
+- [Ninja Male Hair](https://models.codelove.in/models/q-animated-characters-ninja-male-hair/) — https://models.codelove.in/library/q-animated-characters/ninja-male-hair.glb · 8,016 tris · 3.24×3.2×1.16 · 233 KB · rigged · 11 animations inside
+- [Ninja Sand](https://models.codelove.in/models/q-animated-characters-ninja-sand/) — https://models.codelove.in/library/q-animated-characters/ninja-sand.glb · 2,720 tris · 3.24×3.16×0.95 · 175 KB · rigged · 11 animations inside
+- [Ninja Sand Female](https://models.codelove.in/models/q-animated-characters-ninja-sand-female/) — https://models.codelove.in/library/q-animated-characters/ninja-sand-female.glb · 7,094 tris · 3.24×3.2×1.53 · 223 KB · rigged · 11 animations inside
+- [Old Classy Female](https://models.codelove.in/models/q-animated-characters-old-classy-female/) — https://models.codelove.in/library/q-animated-characters/old-classy-female.glb · 7,002 tris · 3.24×3.77×1.42 · 219 KB · rigged · 11 animations inside
+- [Old Classy Male](https://models.codelove.in/models/q-animated-characters-old-classy-male/) — https://models.codelove.in/library/q-animated-characters/old-classy-male.glb · 5,432 tris · 3.24×3.77×1.15 · 205 KB · rigged · 11 animations inside
+- [Pirate Female](https://models.codelove.in/models/q-animated-characters-pirate-female/) — https://models.codelove.in/library/q-animated-characters/pirate-female.glb · 9,450 tris · 3.24×3.92×1.39 · 249 KB · rigged · 11 animations inside
+- [Pirate Male](https://models.codelove.in/models/q-animated-characters-pirate-male/) — https://models.codelove.in/library/q-animated-characters/pirate-male.glb · 2,724 tris · 3.24×3.79×1.34 · 174 KB · rigged · 11 animations inside
+- [Pug](https://models.codelove.in/models/q-animated-characters-pug/) — https://models.codelove.in/library/q-animated-characters/pug.glb · 2,124 tris · 3.24×2.83×0.96 · 172 KB · rigged · 11 animations inside
+- [Soldier Female](https://models.codelove.in/models/q-animated-characters-soldier-female/) — https://models.codelove.in/library/q-animated-characters/soldier-female.glb · 7,060 tris · 3.24×3.2×1.42 · 220 KB · rigged · 11 animations inside
+- [Soldier Male](https://models.codelove.in/models/q-animated-characters-soldier-male/) — https://models.codelove.in/library/q-animated-characters/soldier-male.glb · 2,994 tris · 3.24×3.28×1.15 · 177 KB · rigged · 11 animations inside
+- [Suit Female](https://models.codelove.in/models/q-animated-characters-suit-female/) — https://models.codelove.in/library/q-animated-characters/suit-female.glb · 6,804 tris · 3.24×3.2×1.42 · 215 KB · rigged · 11 animations inside
+- [Suit Male](https://models.codelove.in/models/q-animated-characters-suit-male/) — https://models.codelove.in/library/q-animated-characters/suit-male.glb · 6,518 tris · 3.24×3.33×1.32 · 213 KB · rigged · 11 animations inside
+- [Viking Female](https://models.codelove.in/models/q-animated-characters-viking-female/) — https://models.codelove.in/library/q-animated-characters/viking-female.glb · 7,314 tris · 3.24×3.2×1.42 · 230 KB · rigged · 11 animations inside
+- [Viking Helmet](https://models.codelove.in/models/q-animated-characters-viking-helmet/) — https://models.codelove.in/library/q-animated-characters/viking-helmet.glb · 6,494 tris · 3.24×3.55×1.11 · 227 KB · rigged · 11 animations inside
+- [Viking Male](https://models.codelove.in/models/q-animated-characters-viking-male/) — https://models.codelove.in/library/q-animated-characters/viking-male.glb · 6,260 tris · 3.24×3.63×1.32 · 220 KB · rigged · 11 animations inside
+- [Witch](https://models.codelove.in/models/q-animated-characters-witch/) — https://models.codelove.in/library/q-animated-characters/witch.glb · 7,060 tris · 3.24×4.29×1.7 · 222 KB · rigged · 11 animations inside
+- [Wizard](https://models.codelove.in/models/q-animated-characters-wizard/) — https://models.codelove.in/library/q-animated-characters/wizard.glb · 6,478 tris · 3.24×4.1×1.73 · 219 KB · rigged · 11 animations inside
+- [Worker Female](https://models.codelove.in/models/q-animated-characters-worker-female/) — https://models.codelove.in/library/q-animated-characters/worker-female.glb · 5,852 tris · 3.24×3.43×1.51 · 206 KB · rigged · 11 animations inside
+- [Worker Male](https://models.codelove.in/models/q-animated-characters-worker-male/) — https://models.codelove.in/library/q-animated-characters/worker-male.glb · 2,524 tris · 3.24×3.34×1.28 · 166 KB · rigged · 11 animations inside
+- [Zombie Female](https://models.codelove.in/models/q-animated-characters-zombie-female/) — https://models.codelove.in/library/q-animated-characters/zombie-female.glb · 9,744 tris · 3.24×3.2×1.32 · 249 KB · rigged · 11 animations inside
+- [Zombie Male](https://models.codelove.in/models/q-animated-characters-zombie-male/) — https://models.codelove.in/library/q-animated-characters/zombie-male.glb · 4,046 tris · 3.24×3.11×0.99 · 188 KB · rigged · 11 animations inside

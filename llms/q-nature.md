@@ -1,0 +1,172 @@
+# Ultimate Nature Pack — 150 free 3D models (Nature 81, Trees 69)
+
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC0 1.0 — public domain — No attribution required.
+
+- Collection page: https://models.codelove.in/models/collection/q-nature/
+- Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/q-nature.json)
+- Every collection: https://models.codelove.in/llms.txt
+
+- Format: glTF 2.0 binary (.glb), one file per model with textures embedded, compressed with EXT_meshopt_compression and EXT_texture_webp. three.js (GLTFLoader + MeshoptDecoder; drei's useGLTF sets this up) and Babylon.js load them directly; other engines need meshopt support or a decompressed copy.
+- Size is the bounding box (width × height × depth) in glTF units, which are metres by the glTF spec; models are Y-up. A few imported models are not to real-world scale, so scale them to fit.
+- Rigged humans use a Biped skeleton (root bone Bip01; the child characters use Bip02). The 20 animation clips (10 motions: idle, look around, talk, thoughtful, wave, cheer, clap, dance, walk, run) are separate skeleton-only .glb files in a female (f_) and a male (m_) set: load a character and a clip from its set, then play the clip with THREE.AnimationMixer — the bone names match.
+- Each .glb carries its license and credit in the glTF asset block (asset.copyright, asset.extras).
+
+Each line: name and model page — .glb URL · triangles · size · file size, then notes. Total 3.7 MB.
+
+## Models
+
+### Nature (81)
+
+- [Bush 1](https://models.codelove.in/models/q-nature-bush-1/) — https://models.codelove.in/library/q-nature/bush-1.glb · 364 tris · 1.33×1.24×1.69 · 10 KB
+- [Bush 2](https://models.codelove.in/models/q-nature-bush-2/) — https://models.codelove.in/library/q-nature/bush-2.glb · 266 tris · 1.35×1.11×1.33 · 8 KB
+- [Bush Berries 1](https://models.codelove.in/models/q-nature-bush-berries-1/) — https://models.codelove.in/library/q-nature/bush-berries-1.glb · 891 tris · 1.39×1.28×1.72 · 20 KB
+- [Bush Berries 2](https://models.codelove.in/models/q-nature-bush-berries-2/) — https://models.codelove.in/library/q-nature/bush-berries-2.glb · 795 tris · 1.34×1.13×1.33 · 18 KB
+- [Bush Snow 1](https://models.codelove.in/models/q-nature-bush-snow-1/) — https://models.codelove.in/library/q-nature/bush-snow-1.glb · 460 tris · 1.39×1.28×1.78 · 12 KB
+- [Bush Snow 2](https://models.codelove.in/models/q-nature-bush-snow-2/) — https://models.codelove.in/library/q-nature/bush-snow-2.glb · 338 tris · 1.36×1.16×1.36 · 10 KB
+- [Cactus 1](https://models.codelove.in/models/q-nature-cactus-1/) — https://models.codelove.in/library/q-nature/cactus-1.glb · 434 tris · 0.55×1.01×0.56 · 13 KB
+- [Cactus 2](https://models.codelove.in/models/q-nature-cactus-2/) — https://models.codelove.in/library/q-nature/cactus-2.glb · 720 tris · 0.7×1.7×1.05 · 15 KB
+- [Cactus 3](https://models.codelove.in/models/q-nature-cactus-3/) — https://models.codelove.in/library/q-nature/cactus-3.glb · 416 tris · 0.34×1.41×1 · 10 KB
+- [Cactus 4](https://models.codelove.in/models/q-nature-cactus-4/) — https://models.codelove.in/library/q-nature/cactus-4.glb · 1,152 tris · 0.11×1.37×0.92 · 22 KB
+- [Cactus 5](https://models.codelove.in/models/q-nature-cactus-5/) — https://models.codelove.in/library/q-nature/cactus-5.glb · 560 tris · 0.11×0.88×0.68 · 13 KB
+- [Cactus Flower 1](https://models.codelove.in/models/q-nature-cactus-flower-1/) — https://models.codelove.in/library/q-nature/cactus-flower-1.glb · 2,112 tris · 0.88×0.36×0.87 · 41 KB
+- [Cactus Flowers 2](https://models.codelove.in/models/q-nature-cactus-flowers-2/) — https://models.codelove.in/library/q-nature/cactus-flowers-2.glb · 1,488 tris · 0.77×1.94×1.28 · 30 KB
+- [Cactus Flowers 3](https://models.codelove.in/models/q-nature-cactus-flowers-3/) — https://models.codelove.in/library/q-nature/cactus-flowers-3.glb · 1,184 tris · 0.48×1.67×1.12 · 24 KB
+- [Cactus Flowers 4](https://models.codelove.in/models/q-nature-cactus-flowers-4/) — https://models.codelove.in/library/q-nature/cactus-flowers-4.glb · 1,632 tris · 0.11×1.38×0.97 · 31 KB
+- [Cactus Flowers 5](https://models.codelove.in/models/q-nature-cactus-flowers-5/) — https://models.codelove.in/library/q-nature/cactus-flowers-5.glb · 800 tris · 0.11×0.94×0.73 · 18 KB
+- [Corn 1](https://models.codelove.in/models/q-nature-corn-1/) — https://models.codelove.in/library/q-nature/corn-1.glb · 566 tris · 0.82×1.98×1.09 · 13 KB
+- [Corn 2](https://models.codelove.in/models/q-nature-corn-2/) — https://models.codelove.in/library/q-nature/corn-2.glb · 734 tris · 0.82×1.98×1.09 · 18 KB
+- [Flowers](https://models.codelove.in/models/q-nature-flowers/) — https://models.codelove.in/library/q-nature/flowers.glb · 408 tris · 0.49×0.83×0.61 · 13 KB
+- [Grass](https://models.codelove.in/models/q-nature-grass/) — https://models.codelove.in/library/q-nature/grass.glb · 192 tris · 0.37×1.01×0.33 · 6 KB
+- [Grass 2](https://models.codelove.in/models/q-nature-grass-2/) — https://models.codelove.in/library/q-nature/grass-2.glb · 192 tris · 0.32×1.2×0.44 · 6 KB
+- [Grass Short](https://models.codelove.in/models/q-nature-grass-short/) — https://models.codelove.in/library/q-nature/grass-short.glb · 192 tris · 0.32×0.41×0.44 · 6 KB
+- [Lilypad](https://models.codelove.in/models/q-nature-lilypad/) — https://models.codelove.in/library/q-nature/lilypad.glb · 372 tris · 1.2×0.22×1.19 · 11 KB
+- [Plant 1](https://models.codelove.in/models/q-nature-plant-1/) — https://models.codelove.in/library/q-nature/plant-1.glb · 295 tris · 1.2×0.51×0.95 · 9 KB
+- [Plant 2](https://models.codelove.in/models/q-nature-plant-2/) — https://models.codelove.in/library/q-nature/plant-2.glb · 218 tris · 0.69×1.77×0.69 · 8 KB
+- [Plant 3](https://models.codelove.in/models/q-nature-plant-3/) — https://models.codelove.in/library/q-nature/plant-3.glb · 600 tris · 1.09×0.94×0.97 · 14 KB
+- [Plant 4](https://models.codelove.in/models/q-nature-plant-4/) — https://models.codelove.in/library/q-nature/plant-4.glb · 512 tris · 1.92×0.81×2.12 · 12 KB
+- [Plant 5](https://models.codelove.in/models/q-nature-plant-5/) — https://models.codelove.in/library/q-nature/plant-5.glb · 620 tris · 1.74×1.39×1.72 · 16 KB
+- [Rock 1](https://models.codelove.in/models/q-nature-rock-1/) — https://models.codelove.in/library/q-nature/rock-1.glb · 70 tris · 0.48×0.88×0.47 · 4 KB
+- [Rock 2](https://models.codelove.in/models/q-nature-rock-2/) — https://models.codelove.in/library/q-nature/rock-2.glb · 80 tris · 0.56×0.65×0.56 · 4 KB
+- [Rock 3](https://models.codelove.in/models/q-nature-rock-3/) — https://models.codelove.in/library/q-nature/rock-3.glb · 72 tris · 0.74×0.68×0.8 · 4 KB
+- [Rock 4](https://models.codelove.in/models/q-nature-rock-4/) — https://models.codelove.in/library/q-nature/rock-4.glb · 128 tris · 0.74×0.78×1.25 · 5 KB
+- [Rock 5](https://models.codelove.in/models/q-nature-rock-5/) — https://models.codelove.in/library/q-nature/rock-5.glb · 90 tris · 0.66×0.65×0.92 · 4 KB
+- [Rock 6](https://models.codelove.in/models/q-nature-rock-6/) — https://models.codelove.in/library/q-nature/rock-6.glb · 116 tris · 0.91×0.71×1.14 · 5 KB
+- [Rock 7](https://models.codelove.in/models/q-nature-rock-7/) — https://models.codelove.in/library/q-nature/rock-7.glb · 94 tris · 0.88×0.85×1.1 · 5 KB
+- [Rock Moss 1](https://models.codelove.in/models/q-nature-rock-moss-1/) — https://models.codelove.in/library/q-nature/rock-moss-1.glb · 70 tris · 0.48×0.95×0.47 · 5 KB
+- [Rock Moss 2](https://models.codelove.in/models/q-nature-rock-moss-2/) — https://models.codelove.in/library/q-nature/rock-moss-2.glb · 78 tris · 0.61×0.69×0.65 · 5 KB
+- [Rock Moss 3](https://models.codelove.in/models/q-nature-rock-moss-3/) — https://models.codelove.in/library/q-nature/rock-moss-3.glb · 68 tris · 0.74×0.56×0.8 · 5 KB
+- [Rock Moss 4](https://models.codelove.in/models/q-nature-rock-moss-4/) — https://models.codelove.in/library/q-nature/rock-moss-4.glb · 128 tris · 0.74×0.78×1.25 · 6 KB
+- [Rock Moss 5](https://models.codelove.in/models/q-nature-rock-moss-5/) — https://models.codelove.in/library/q-nature/rock-moss-5.glb · 88 tris · 0.66×0.58×0.92 · 6 KB
+- [Rock Moss 6](https://models.codelove.in/models/q-nature-rock-moss-6/) — https://models.codelove.in/library/q-nature/rock-moss-6.glb · 116 tris · 0.91×0.71×1.14 · 6 KB
+- [Rock Moss 7](https://models.codelove.in/models/q-nature-rock-moss-7/) — https://models.codelove.in/library/q-nature/rock-moss-7.glb · 88 tris · 0.88×0.77×1.1 · 6 KB
+- [Rock Snow 1](https://models.codelove.in/models/q-nature-rock-snow-1/) — https://models.codelove.in/library/q-nature/rock-snow-1.glb · 102 tris · 0.48×0.98×0.47 · 6 KB
+- [Rock Snow 2](https://models.codelove.in/models/q-nature-rock-snow-2/) — https://models.codelove.in/library/q-nature/rock-snow-2.glb · 118 tris · 0.61×0.72×0.65 · 6 KB
+- [Rock Snow 3](https://models.codelove.in/models/q-nature-rock-snow-3/) — https://models.codelove.in/library/q-nature/rock-snow-3.glb · 96 tris · 0.74×0.58×0.8 · 6 KB
+- [Rock Snow 4](https://models.codelove.in/models/q-nature-rock-snow-4/) — https://models.codelove.in/library/q-nature/rock-snow-4.glb · 188 tris · 0.74×0.8×1.25 · 8 KB
+- [Rock Snow 5](https://models.codelove.in/models/q-nature-rock-snow-5/) — https://models.codelove.in/library/q-nature/rock-snow-5.glb · 124 tris · 0.66×0.61×0.92 · 6 KB
+- [Rock Snow 6](https://models.codelove.in/models/q-nature-rock-snow-6/) — https://models.codelove.in/library/q-nature/rock-snow-6.glb · 184 tris · 0.91×0.74×1.14 · 7 KB
+- [Rock Snow 7](https://models.codelove.in/models/q-nature-rock-snow-7/) — https://models.codelove.in/library/q-nature/rock-snow-7.glb · 154 tris · 0.88×0.79×1.1 · 7 KB
+- [Tree Stump](https://models.codelove.in/models/q-nature-tree-stump/) — https://models.codelove.in/library/q-nature/tree-stump.glb · 232 tris · 1.36×0.62×1.03 · 9 KB
+- [Tree Stump Moss](https://models.codelove.in/models/q-nature-tree-stump-moss/) — https://models.codelove.in/library/q-nature/tree-stump-moss.glb · 232 tris · 1.36×0.62×1.03 · 8 KB
+- [Tree Stump Snow](https://models.codelove.in/models/q-nature-tree-stump-snow/) — https://models.codelove.in/library/q-nature/tree-stump-snow.glb · 258 tris · 1.36×0.62×1.03 · 9 KB
+- [Wheat](https://models.codelove.in/models/q-nature-wheat/) — https://models.codelove.in/library/q-nature/wheat.glb · 408 tris · 0.36×1.1×0.36 · 10 KB
+- [Willow 1](https://models.codelove.in/models/q-nature-willow-1/) — https://models.codelove.in/library/q-nature/willow-1.glb · 1,946 tris · 1.45×2.85×2.55 · 38 KB
+- [Willow 2](https://models.codelove.in/models/q-nature-willow-2/) — https://models.codelove.in/library/q-nature/willow-2.glb · 2,752 tris · 1.96×3.33×3.11 · 51 KB
+- [Willow 3](https://models.codelove.in/models/q-nature-willow-3/) — https://models.codelove.in/library/q-nature/willow-3.glb · 1,044 tris · 1.32×2.35×1.98 · 23 KB
+- [Willow 4](https://models.codelove.in/models/q-nature-willow-4/) — https://models.codelove.in/library/q-nature/willow-4.glb · 1,568 tris · 2.19×3.39×3.04 · 32 KB
+- [Willow 5](https://models.codelove.in/models/q-nature-willow-5/) — https://models.codelove.in/library/q-nature/willow-5.glb · 1,624 tris · 1.01×2.42×2.49 · 33 KB
+- [Willow Autumn 1](https://models.codelove.in/models/q-nature-willow-autumn-1/) — https://models.codelove.in/library/q-nature/willow-autumn-1.glb · 1,946 tris · 1.45×2.85×2.55 · 38 KB
+- [Willow Autumn 2](https://models.codelove.in/models/q-nature-willow-autumn-2/) — https://models.codelove.in/library/q-nature/willow-autumn-2.glb · 2,752 tris · 1.96×3.33×3.11 · 51 KB
+- [Willow Autumn 3](https://models.codelove.in/models/q-nature-willow-autumn-3/) — https://models.codelove.in/library/q-nature/willow-autumn-3.glb · 1,044 tris · 1.32×2.35×1.98 · 23 KB
+- [Willow Autumn 4](https://models.codelove.in/models/q-nature-willow-autumn-4/) — https://models.codelove.in/library/q-nature/willow-autumn-4.glb · 1,568 tris · 2.19×3.39×3.04 · 32 KB
+- [Willow Autumn 5](https://models.codelove.in/models/q-nature-willow-autumn-5/) — https://models.codelove.in/library/q-nature/willow-autumn-5.glb · 1,624 tris · 1.01×2.42×2.49 · 33 KB
+- [Willow Dead 1](https://models.codelove.in/models/q-nature-willow-dead-1/) — https://models.codelove.in/library/q-nature/willow-dead-1.glb · 1,128 tris · 0.5×2.69×1.81 · 22 KB
+- [Willow Dead 2](https://models.codelove.in/models/q-nature-willow-dead-2/) — https://models.codelove.in/library/q-nature/willow-dead-2.glb · 1,860 tris · 1.17×2.84×2.4 · 34 KB
+- [Willow Dead 3](https://models.codelove.in/models/q-nature-willow-dead-3/) — https://models.codelove.in/library/q-nature/willow-dead-3.glb · 400 tris · 0.31×1.91×1.58 · 10 KB
+- [Willow Dead 4](https://models.codelove.in/models/q-nature-willow-dead-4/) — https://models.codelove.in/library/q-nature/willow-dead-4.glb · 784 tris · 1.01×2.72×2.59 · 17 KB
+- [Willow Dead 5](https://models.codelove.in/models/q-nature-willow-dead-5/) — https://models.codelove.in/library/q-nature/willow-dead-5.glb · 496 tris · 0.57×2.04×1.95 · 12 KB
+- [Willow Dead Snow 1](https://models.codelove.in/models/q-nature-willow-dead-snow-1/) — https://models.codelove.in/library/q-nature/willow-dead-snow-1.glb · 1,220 tris · 0.5×2.69×1.81 · 25 KB
+- [Willow Dead Snow 2](https://models.codelove.in/models/q-nature-willow-dead-snow-2/) — https://models.codelove.in/library/q-nature/willow-dead-snow-2.glb · 2,056 tris · 1.17×2.84×2.4 · 38 KB
+- [Willow Dead Snow 3](https://models.codelove.in/models/q-nature-willow-dead-snow-3/) — https://models.codelove.in/library/q-nature/willow-dead-snow-3.glb · 440 tris · 0.31×1.91×1.58 · 12 KB
+- [Willow Dead Snow 4](https://models.codelove.in/models/q-nature-willow-dead-snow-4/) — https://models.codelove.in/library/q-nature/willow-dead-snow-4.glb · 856 tris · 1.01×2.72×2.59 · 19 KB
+- [Willow Dead Snow 5](https://models.codelove.in/models/q-nature-willow-dead-snow-5/) — https://models.codelove.in/library/q-nature/willow-dead-snow-5.glb · 564 tris · 0.57×2.04×1.95 · 14 KB
+- [Willow Snow 1](https://models.codelove.in/models/q-nature-willow-snow-1/) — https://models.codelove.in/library/q-nature/willow-snow-1.glb · 2,010 tris · 1.45×2.93×2.57 · 41 KB
+- [Willow Snow 2](https://models.codelove.in/models/q-nature-willow-snow-2/) — https://models.codelove.in/library/q-nature/willow-snow-2.glb · 2,820 tris · 1.96×3.46×3.16 · 53 KB
+- [Willow Snow 3](https://models.codelove.in/models/q-nature-willow-snow-3/) — https://models.codelove.in/library/q-nature/willow-snow-3.glb · 1,096 tris · 1.32×2.41×1.98 · 25 KB
+- [Willow Snow 4](https://models.codelove.in/models/q-nature-willow-snow-4/) — https://models.codelove.in/library/q-nature/willow-snow-4.glb · 1,636 tris · 2.19×3.46×3.04 · 34 KB
+- [Willow Snow 5](https://models.codelove.in/models/q-nature-willow-snow-5/) — https://models.codelove.in/library/q-nature/willow-snow-5.glb · 1,720 tris · 1.01×2.46×2.49 · 36 KB
+- [Wood Log](https://models.codelove.in/models/q-nature-wood-log/) — https://models.codelove.in/library/q-nature/wood-log.glb · 464 tris · 0.63×0.75×2.67 · 13 KB
+- [Wood Log Moss](https://models.codelove.in/models/q-nature-wood-log-moss/) — https://models.codelove.in/library/q-nature/wood-log-moss.glb · 614 tris · 0.9×0.69×2.67 · 18 KB
+- [Wood Log Snow](https://models.codelove.in/models/q-nature-wood-log-snow/) — https://models.codelove.in/library/q-nature/wood-log-snow.glb · 280 tris · 0.63×0.58×2.5 · 9 KB
+
+### Trees (69)
+
+- [Birch Tree 1](https://models.codelove.in/models/q-nature-birch-tree-1/) — https://models.codelove.in/library/q-nature/birch-tree-1.glb · 1,704 tris · 1.7×3.57×2.48 · 36 KB
+- [Birch Tree 2](https://models.codelove.in/models/q-nature-birch-tree-2/) — https://models.codelove.in/library/q-nature/birch-tree-2.glb · 1,567 tris · 1.47×4.03×1.69 · 32 KB
+- [Birch Tree 3](https://models.codelove.in/models/q-nature-birch-tree-3/) — https://models.codelove.in/library/q-nature/birch-tree-3.glb · 1,730 tris · 1.57×4.09×1.77 · 35 KB
+- [Birch Tree 4](https://models.codelove.in/models/q-nature-birch-tree-4/) — https://models.codelove.in/library/q-nature/birch-tree-4.glb · 2,338 tris · 1.15×3.56×3.29 · 47 KB
+- [Birch Tree 5](https://models.codelove.in/models/q-nature-birch-tree-5/) — https://models.codelove.in/library/q-nature/birch-tree-5.glb · 1,734 tris · 1.19×5.01×1.93 · 36 KB
+- [Birch Tree Autumn 1](https://models.codelove.in/models/q-nature-birch-tree-autumn-1/) — https://models.codelove.in/library/q-nature/birch-tree-autumn-1.glb · 1,704 tris · 1.7×3.57×2.48 · 36 KB
+- [Birch Tree Autumn 2](https://models.codelove.in/models/q-nature-birch-tree-autumn-2/) — https://models.codelove.in/library/q-nature/birch-tree-autumn-2.glb · 1,567 tris · 1.47×4.03×1.69 · 32 KB
+- [Birch Tree Autumn 3](https://models.codelove.in/models/q-nature-birch-tree-autumn-3/) — https://models.codelove.in/library/q-nature/birch-tree-autumn-3.glb · 1,730 tris · 1.57×4.09×1.77 · 35 KB
+- [Birch Tree Autumn 4](https://models.codelove.in/models/q-nature-birch-tree-autumn-4/) — https://models.codelove.in/library/q-nature/birch-tree-autumn-4.glb · 2,338 tris · 1.15×3.56×3.29 · 47 KB
+- [Birch Tree Autumn 5](https://models.codelove.in/models/q-nature-birch-tree-autumn-5/) — https://models.codelove.in/library/q-nature/birch-tree-autumn-5.glb · 1,734 tris · 1.19×5.01×1.93 · 36 KB
+- [Birch Tree Dead 1](https://models.codelove.in/models/q-nature-birch-tree-dead-1/) — https://models.codelove.in/library/q-nature/birch-tree-dead-1.glb · 820 tris · 0.48×2.25×1.63 · 18 KB
+- [Birch Tree Dead 2](https://models.codelove.in/models/q-nature-birch-tree-dead-2/) — https://models.codelove.in/library/q-nature/birch-tree-dead-2.glb · 1,311 tris · 0.69×2.63×0.88 · 26 KB
+- [Birch Tree Dead 3](https://models.codelove.in/models/q-nature-birch-tree-dead-3/) — https://models.codelove.in/library/q-nature/birch-tree-dead-3.glb · 1,346 tris · 0.72×3.18×0.81 · 26 KB
+- [Birch Tree Dead 4](https://models.codelove.in/models/q-nature-birch-tree-dead-4/) — https://models.codelove.in/library/q-nature/birch-tree-dead-4.glb · 1,570 tris · 0.5×2.69×2.6 · 31 KB
+- [Birch Tree Dead 5](https://models.codelove.in/models/q-nature-birch-tree-dead-5/) — https://models.codelove.in/library/q-nature/birch-tree-dead-5.glb · 1,222 tris · 0.57×4.37×1.05 · 24 KB
+- [Birch Tree Dead Snow 1](https://models.codelove.in/models/q-nature-birch-tree-dead-snow-1/) — https://models.codelove.in/library/q-nature/birch-tree-dead-snow-1.glb · 876 tris · 0.48×2.25×1.63 · 20 KB
+- [Birch Tree Dead Snow 2](https://models.codelove.in/models/q-nature-birch-tree-dead-snow-2/) — https://models.codelove.in/library/q-nature/birch-tree-dead-snow-2.glb · 1,433 tris · 0.69×2.63×0.88 · 29 KB
+- [Birch Tree Dead Snow 3](https://models.codelove.in/models/q-nature-birch-tree-dead-snow-3/) — https://models.codelove.in/library/q-nature/birch-tree-dead-snow-3.glb · 1,422 tris · 0.72×3.18×0.81 · 29 KB
+- [Birch Tree Dead Snow 4](https://models.codelove.in/models/q-nature-birch-tree-dead-snow-4/) — https://models.codelove.in/library/q-nature/birch-tree-dead-snow-4.glb · 1,718 tris · 0.5×2.69×2.6 · 35 KB
+- [Birch Tree Dead Snow 5](https://models.codelove.in/models/q-nature-birch-tree-dead-snow-5/) — https://models.codelove.in/library/q-nature/birch-tree-dead-snow-5.glb · 1,268 tris · 0.57×4.37×1.05 · 26 KB
+- [Birch Tree Snow 1](https://models.codelove.in/models/q-nature-birch-tree-snow-1/) — https://models.codelove.in/library/q-nature/birch-tree-snow-1.glb · 1,804 tris · 1.7×3.59×2.48 · 39 KB
+- [Birch Tree Snow 2](https://models.codelove.in/models/q-nature-birch-tree-snow-2/) — https://models.codelove.in/library/q-nature/birch-tree-snow-2.glb · 1,611 tris · 1.47×4.09×1.69 · 34 KB
+- [Birch Tree Snow 3](https://models.codelove.in/models/q-nature-birch-tree-snow-3/) — https://models.codelove.in/library/q-nature/birch-tree-snow-3.glb · 1,798 tris · 1.57×4.15×1.77 · 38 KB
+- [Birch Tree Snow 4](https://models.codelove.in/models/q-nature-birch-tree-snow-4/) — https://models.codelove.in/library/q-nature/birch-tree-snow-4.glb · 2,478 tris · 1.15×3.6×3.29 · 51 KB
+- [Birch Tree Snow 5](https://models.codelove.in/models/q-nature-birch-tree-snow-5/) — https://models.codelove.in/library/q-nature/birch-tree-snow-5.glb · 1,806 tris · 1.19×5.06×1.93 · 38 KB
+- [Common Tree 1](https://models.codelove.in/models/q-nature-common-tree-1/) — https://models.codelove.in/library/q-nature/common-tree-1.glb · 2,888 tris · 1.89×2.48×2.77 · 53 KB
+- [Common Tree 2](https://models.codelove.in/models/q-nature-common-tree-2/) — https://models.codelove.in/library/q-nature/common-tree-2.glb · 2,950 tris · 1.66×3.12×2.54 · 54 KB
+- [Common Tree 3](https://models.codelove.in/models/q-nature-common-tree-3/) — https://models.codelove.in/library/q-nature/common-tree-3.glb · 1,584 tris · 1.27×3.46×1.56 · 32 KB
+- [Common Tree 4](https://models.codelove.in/models/q-nature-common-tree-4/) — https://models.codelove.in/library/q-nature/common-tree-4.glb · 1,351 tris · 1.58×2.78×1.8 · 28 KB
+- [Common Tree 5](https://models.codelove.in/models/q-nature-common-tree-5/) — https://models.codelove.in/library/q-nature/common-tree-5.glb · 1,836 tris · 1.29×2.53×2.25 · 35 KB
+- [Common Tree Autumn 1](https://models.codelove.in/models/q-nature-common-tree-autumn-1/) — https://models.codelove.in/library/q-nature/common-tree-autumn-1.glb · 2,888 tris · 1.89×2.48×2.77 · 53 KB
+- [Common Tree Autumn 2](https://models.codelove.in/models/q-nature-common-tree-autumn-2/) — https://models.codelove.in/library/q-nature/common-tree-autumn-2.glb · 2,950 tris · 1.66×3.12×2.54 · 55 KB
+- [Common Tree Autumn 3](https://models.codelove.in/models/q-nature-common-tree-autumn-3/) — https://models.codelove.in/library/q-nature/common-tree-autumn-3.glb · 1,584 tris · 1.27×3.46×1.56 · 32 KB
+- [Common Tree Autumn 4](https://models.codelove.in/models/q-nature-common-tree-autumn-4/) — https://models.codelove.in/library/q-nature/common-tree-autumn-4.glb · 1,351 tris · 1.58×2.78×1.8 · 28 KB
+- [Common Tree Autumn 5](https://models.codelove.in/models/q-nature-common-tree-autumn-5/) — https://models.codelove.in/library/q-nature/common-tree-autumn-5.glb · 1,836 tris · 1.29×2.53×2.25 · 35 KB
+- [Common Tree Dead 1](https://models.codelove.in/models/q-nature-common-tree-dead-1/) — https://models.codelove.in/library/q-nature/common-tree-dead-1.glb · 2,360 tris · 1.04×2.22×2.12 · 42 KB
+- [Common Tree Dead 2](https://models.codelove.in/models/q-nature-common-tree-dead-2/) — https://models.codelove.in/library/q-nature/common-tree-dead-2.glb · 2,360 tris · 1.33×2.96×1.86 · 42 KB
+- [Common Tree Dead 3](https://models.codelove.in/models/q-nature-common-tree-dead-3/) — https://models.codelove.in/library/q-nature/common-tree-dead-3.glb · 944 tris · 0.64×3×0.81 · 18 KB
+- [Common Tree Dead 4](https://models.codelove.in/models/q-nature-common-tree-dead-4/) — https://models.codelove.in/library/q-nature/common-tree-dead-4.glb · 1,008 tris · 0.82×2.37×1.08 · 20 KB
+- [Common Tree Dead 5](https://models.codelove.in/models/q-nature-common-tree-dead-5/) — https://models.codelove.in/library/q-nature/common-tree-dead-5.glb · 1,424 tris · 0.84×2.3×1.2 · 27 KB
+- [Common Tree Dead Snow 1](https://models.codelove.in/models/q-nature-common-tree-dead-snow-1/) — https://models.codelove.in/library/q-nature/common-tree-dead-snow-1.glb · 2,628 tris · 1.04×2.22×2.12 · 48 KB
+- [Common Tree Dead Snow 2](https://models.codelove.in/models/q-nature-common-tree-dead-snow-2/) — https://models.codelove.in/library/q-nature/common-tree-dead-snow-2.glb · 2,619 tris · 1.33×2.96×1.86 · 48 KB
+- [Common Tree Dead Snow 3](https://models.codelove.in/models/q-nature-common-tree-dead-snow-3/) — https://models.codelove.in/library/q-nature/common-tree-dead-snow-3.glb · 1,008 tris · 0.64×3×0.81 · 21 KB
+- [Common Tree Dead Snow 4](https://models.codelove.in/models/q-nature-common-tree-dead-snow-4/) — https://models.codelove.in/library/q-nature/common-tree-dead-snow-4.glb · 1,104 tris · 0.82×2.37×1.08 · 23 KB
+- [Common Tree Dead Snow 5](https://models.codelove.in/models/q-nature-common-tree-dead-snow-5/) — https://models.codelove.in/library/q-nature/common-tree-dead-snow-5.glb · 1,552 tris · 0.84×2.3×1.2 · 30 KB
+- [Common Tree Snow 1](https://models.codelove.in/models/q-nature-common-tree-snow-1/) — https://models.codelove.in/library/q-nature/common-tree-snow-1.glb · 2,966 tris · 1.89×2.51×2.77 · 55 KB
+- [Common Tree Snow 2](https://models.codelove.in/models/q-nature-common-tree-snow-2/) — https://models.codelove.in/library/q-nature/common-tree-snow-2.glb · 3,048 tris · 1.66×3.17×2.54 · 57 KB
+- [Common Tree Snow 3](https://models.codelove.in/models/q-nature-common-tree-snow-3/) — https://models.codelove.in/library/q-nature/common-tree-snow-3.glb · 1,672 tris · 1.27×3.47×1.56 · 35 KB
+- [Common Tree Snow 4](https://models.codelove.in/models/q-nature-common-tree-snow-4/) — https://models.codelove.in/library/q-nature/common-tree-snow-4.glb · 1,405 tris · 1.58×2.8×1.8 · 30 KB
+- [Common Tree Snow 5](https://models.codelove.in/models/q-nature-common-tree-snow-5/) — https://models.codelove.in/library/q-nature/common-tree-snow-5.glb · 1,916 tris · 1.29×2.57×2.25 · 38 KB
+- [Palm Tree 1](https://models.codelove.in/models/q-nature-palm-tree-1/) — https://models.codelove.in/library/q-nature/palm-tree-1.glb · 1,772 tris · 2.88×4.47×2.61 · 36 KB
+- [Palm Tree 2](https://models.codelove.in/models/q-nature-palm-tree-2/) — https://models.codelove.in/library/q-nature/palm-tree-2.glb · 1,232 tris · 2.32×2.91×3.18 · 28 KB
+- [Palm Tree 3](https://models.codelove.in/models/q-nature-palm-tree-3/) — https://models.codelove.in/library/q-nature/palm-tree-3.glb · 1,496 tris · 2.88×3.93×2.51 · 34 KB
+- [Palm Tree 4](https://models.codelove.in/models/q-nature-palm-tree-4/) — https://models.codelove.in/library/q-nature/palm-tree-4.glb · 1,052 tris · 2.34×3.47×2.59 · 26 KB
+- [Pine Tree 1](https://models.codelove.in/models/q-nature-pine-tree-1/) — https://models.codelove.in/library/q-nature/pine-tree-1.glb · 1,911 tris · 1.96×2.7×1.81 · 38 KB
+- [Pine Tree 2](https://models.codelove.in/models/q-nature-pine-tree-2/) — https://models.codelove.in/library/q-nature/pine-tree-2.glb · 1,681 tris · 1.8×3.56×1.96 · 33 KB
+- [Pine Tree 3](https://models.codelove.in/models/q-nature-pine-tree-3/) — https://models.codelove.in/library/q-nature/pine-tree-3.glb · 2,383 tris · 2.16×3.3×1.95 · 46 KB
+- [Pine Tree 4](https://models.codelove.in/models/q-nature-pine-tree-4/) — https://models.codelove.in/library/q-nature/pine-tree-4.glb · 1,695 tris · 1.25×3.34×1.39 · 33 KB
+- [Pine Tree 5](https://models.codelove.in/models/q-nature-pine-tree-5/) — https://models.codelove.in/library/q-nature/pine-tree-5.glb · 1,566 tris · 1.47×2.69×1.34 · 32 KB
+- [Pine Tree Autumn 1](https://models.codelove.in/models/q-nature-pine-tree-autumn-1/) — https://models.codelove.in/library/q-nature/pine-tree-autumn-1.glb · 1,911 tris · 1.96×2.7×1.81 · 39 KB
+- [Pine Tree Autumn 2](https://models.codelove.in/models/q-nature-pine-tree-autumn-2/) — https://models.codelove.in/library/q-nature/pine-tree-autumn-2.glb · 1,681 tris · 1.8×3.56×1.96 · 35 KB
+- [Pine Tree Autumn 3](https://models.codelove.in/models/q-nature-pine-tree-autumn-3/) — https://models.codelove.in/library/q-nature/pine-tree-autumn-3.glb · 2,383 tris · 2.16×3.3×1.95 · 47 KB
+- [Pine Tree Autumn 4](https://models.codelove.in/models/q-nature-pine-tree-autumn-4/) — https://models.codelove.in/library/q-nature/pine-tree-autumn-4.glb · 1,695 tris · 1.25×3.34×1.39 · 35 KB
+- [Pine Tree Autumn 5](https://models.codelove.in/models/q-nature-pine-tree-autumn-5/) — https://models.codelove.in/library/q-nature/pine-tree-autumn-5.glb · 1,566 tris · 1.47×2.69×1.33 · 33 KB
+- [Pine Tree Snow 1](https://models.codelove.in/models/q-nature-pine-tree-snow-1/) — https://models.codelove.in/library/q-nature/pine-tree-snow-1.glb · 1,911 tris · 1.96×2.7×1.81 · 39 KB
+- [Pine Tree Snow 2](https://models.codelove.in/models/q-nature-pine-tree-snow-2/) — https://models.codelove.in/library/q-nature/pine-tree-snow-2.glb · 1,681 tris · 1.8×3.56×1.96 · 35 KB
+- [Pine Tree Snow 3](https://models.codelove.in/models/q-nature-pine-tree-snow-3/) — https://models.codelove.in/library/q-nature/pine-tree-snow-3.glb · 2,383 tris · 2.16×3.3×1.95 · 47 KB
+- [Pine Tree Snow 4](https://models.codelove.in/models/q-nature-pine-tree-snow-4/) — https://models.codelove.in/library/q-nature/pine-tree-snow-4.glb · 1,695 tris · 1.25×3.34×1.39 · 35 KB
+- [Pine Tree Snow 5](https://models.codelove.in/models/q-nature-pine-tree-snow-5/) — https://models.codelove.in/library/q-nature/pine-tree-snow-5.glb · 1,566 tris · 1.47×2.69×1.34 · 33 KB

@@ -1,0 +1,120 @@
+# Ultimate Food Pack — 103 free 3D models (Food)
+
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC0 1.0 — public domain — No attribution required.
+
+- Collection page: https://models.codelove.in/models/collection/q-food/
+- Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/q-food.json)
+- Every collection: https://models.codelove.in/llms.txt
+
+- Format: glTF 2.0 binary (.glb), one file per model with textures embedded, compressed with EXT_meshopt_compression and EXT_texture_webp. three.js (GLTFLoader + MeshoptDecoder; drei's useGLTF sets this up) and Babylon.js load them directly; other engines need meshopt support or a decompressed copy.
+- Size is the bounding box (width × height × depth) in glTF units, which are metres by the glTF spec; models are Y-up. A few imported models are not to real-world scale, so scale them to fit.
+- Rigged humans use a Biped skeleton (root bone Bip01; the child characters use Bip02). The 20 animation clips (10 motions: idle, look around, talk, thoughtful, wave, cheer, clap, dance, walk, run) are separate skeleton-only .glb files in a female (f_) and a male (m_) set: load a character and a clip from its set, then play the clip with THREE.AnimationMixer — the bone names match.
+- Each .glb carries its license and credit in the glTF asset block (asset.copyright, asset.extras).
+
+Each line: name and model page — .glb URL · triangles · size · file size, then notes. Total 1.2 MB.
+
+## Models
+
+- [Apple](https://models.codelove.in/models/q-food-apple/) — https://models.codelove.in/library/q-food/apple.glb · 440 tris · 0.8×0.85×0.8 · 13 KB
+- [Apple Green](https://models.codelove.in/models/q-food-apple-green/) — https://models.codelove.in/library/q-food/apple-green.glb · 440 tris · 0.8×0.85×0.8 · 13 KB
+- [Avocado](https://models.codelove.in/models/q-food-avocado/) — https://models.codelove.in/library/q-food/avocado.glb · 256 tris · 0.75×1.09×0.54 · 10 KB
+- [Avocado Empty](https://models.codelove.in/models/q-food-avocado-empty/) — https://models.codelove.in/library/q-food/avocado-empty.glb · 212 tris · 0.74×1.09×0.38 · 8 KB
+- [Bacon Burned](https://models.codelove.in/models/q-food-bacon-burned/) — https://models.codelove.in/library/q-food/bacon-burned.glb · 564 tris · 1.16×0.02×0.3 · 13 KB
+- [Bacon Cooked](https://models.codelove.in/models/q-food-bacon-cooked/) — https://models.codelove.in/library/q-food/bacon-cooked.glb · 564 tris · 1.16×0.02×0.3 · 14 KB
+- [Bacon Uncooked](https://models.codelove.in/models/q-food-bacon-uncooked/) — https://models.codelove.in/library/q-food/bacon-uncooked.glb · 564 tris · 1.16×0.02×0.3 · 14 KB
+- [Banana](https://models.codelove.in/models/q-food-banana/) — https://models.codelove.in/library/q-food/banana.glb · 348 tris · 1.18×1.4×0.31 · 9 KB
+- [Bottle1](https://models.codelove.in/models/q-food-bottle1/) — https://models.codelove.in/library/q-food/bottle1.glb · 220 tris · 0.45×1.56×0.45 · 9 KB
+- [Bottle2](https://models.codelove.in/models/q-food-bottle2/) — https://models.codelove.in/library/q-food/bottle2.glb · 220 tris · 0.45×1.62×0.45 · 10 KB
+- [Bread](https://models.codelove.in/models/q-food-bread/) — https://models.codelove.in/library/q-food/bread.glb · 412 tris · 0.69×0.85×1.2 · 9 KB
+- [Bread Slice](https://models.codelove.in/models/q-food-bread-slice/) — https://models.codelove.in/library/q-food/bread-slice.glb · 368 tris · 0.69×0.85×0.11 · 8 KB
+- [Broccoli](https://models.codelove.in/models/q-food-broccoli/) — https://models.codelove.in/library/q-food/broccoli.glb · 270 tris · 0.75×0.9×0.64 · 10 KB
+- [Burger](https://models.codelove.in/models/q-food-burger/) — https://models.codelove.in/library/q-food/burger.glb · 847 tris · 1.65×1.06×1.7 · 26 KB
+- [Burger Bread](https://models.codelove.in/models/q-food-burger-bread/) — https://models.codelove.in/library/q-food/burger-bread.glb · 218 tris · 1.48×0.41×1.58 · 8 KB
+- [Burger Large](https://models.codelove.in/models/q-food-burger-large/) — https://models.codelove.in/library/q-food/burger-large.glb · 1,408 tris · 1.72×1.45×1.67 · 37 KB
+- [Burger Patty Burned](https://models.codelove.in/models/q-food-burger-patty-burned/) — https://models.codelove.in/library/q-food/burger-patty-burned.glb · 128 tris · 1.43×0.34×1.43 · 5 KB
+- [Burger Patty Cooked](https://models.codelove.in/models/q-food-burger-patty-cooked/) — https://models.codelove.in/library/q-food/burger-patty-cooked.glb · 128 tris · 1.43×0.34×1.43 · 5 KB
+- [Burger Patty Raw](https://models.codelove.in/models/q-food-burger-patty-raw/) — https://models.codelove.in/library/q-food/burger-patty-raw.glb · 128 tris · 1.43×0.34×1.43 · 5 KB
+- [Carrot](https://models.codelove.in/models/q-food-carrot/) — https://models.codelove.in/library/q-food/carrot.glb · 864 tris · 0.95×2.78×0.93 · 19 KB
+- [Cheese Singles](https://models.codelove.in/models/q-food-cheese-singles/) — https://models.codelove.in/library/q-food/cheese-singles.glb · 96 tris · 1.03×0.03×0.97 · 4 KB
+- [Cheeseburger](https://models.codelove.in/models/q-food-cheeseburger/) — https://models.codelove.in/library/q-food/cheeseburger.glb · 588 tris · 1.47×0.94×1.54 · 18 KB
+- [Chicken Leg](https://models.codelove.in/models/q-food-chicken-leg/) — https://models.codelove.in/library/q-food/chicken-leg.glb · 288 tris · 1.4×0.58×0.61 · 9 KB
+- [Chocolate Bar](https://models.codelove.in/models/q-food-chocolate-bar/) — https://models.codelove.in/library/q-food/chocolate-bar.glb · 436 tris · 0.57×0.07×0.87 · 9 KB
+- [Chopsticks](https://models.codelove.in/models/q-food-chopsticks/) — https://models.codelove.in/library/q-food/chopsticks.glb · 440 tris · 1.63×0.05×0.13 · 9 KB
+- [Coconut](https://models.codelove.in/models/q-food-coconut/) — https://models.codelove.in/library/q-food/coconut.glb · 82 tris · 0.78×0.78×0.78 · 5 KB
+- [Coconut Half](https://models.codelove.in/models/q-food-coconut-half/) — https://models.codelove.in/library/q-food/coconut-half.glb · 132 tris · 0.78×0.78×0.41 · 7 KB
+- [Cooking Pot](https://models.codelove.in/models/q-food-cooking-pot/) — https://models.codelove.in/library/q-food/cooking-pot.glb · 260 tris · 2.42×1.08×1.99 · 7 KB
+- [Cooking Pot Soup](https://models.codelove.in/models/q-food-cooking-pot-soup/) — https://models.codelove.in/library/q-food/cooking-pot-soup.glb · 260 tris · 2.42×1.08×1.99 · 8 KB
+- [Cooking Pot2](https://models.codelove.in/models/q-food-cooking-pot2/) — https://models.codelove.in/library/q-food/cooking-pot2.glb · 260 tris · 2.29×0.62×1.99 · 7 KB
+- [Cooking Pot2 Soup](https://models.codelove.in/models/q-food-cooking-pot2-soup/) — https://models.codelove.in/library/q-food/cooking-pot2-soup.glb · 260 tris · 2.29×0.62×1.99 · 8 KB
+- [Corndog](https://models.codelove.in/models/q-food-corndog/) — https://models.codelove.in/library/q-food/corndog.glb · 284 tris · 0.26×1.35×0.26 · 9 KB
+- [Croissant](https://models.codelove.in/models/q-food-croissant/) — https://models.codelove.in/library/q-food/croissant.glb · 132 tris · 1.3×0.55×0.73 · 5 KB
+- [Cupcake](https://models.codelove.in/models/q-food-cupcake/) — https://models.codelove.in/library/q-food/cupcake.glb · 412 tris · 0.73×0.93×0.73 · 13 KB
+- [Donut1](https://models.codelove.in/models/q-food-donut1/) — https://models.codelove.in/library/q-food/donut1.glb · 984 tris · 0.86×0.29×0.87 · 25 KB
+- [Donut2](https://models.codelove.in/models/q-food-donut2/) — https://models.codelove.in/library/q-food/donut2.glb · 984 tris · 0.88×0.29×0.87 · 23 KB
+- [Donut3](https://models.codelove.in/models/q-food-donut3/) — https://models.codelove.in/library/q-food/donut3.glb · 504 tris · 0.86×0.28×0.86 · 12 KB
+- [Donut4](https://models.codelove.in/models/q-food-donut4/) — https://models.codelove.in/library/q-food/donut4.glb · 984 tris · 0.88×0.29×0.87 · 23 KB
+- [Double Cheeseburger](https://models.codelove.in/models/q-food-double-cheeseburger/) — https://models.codelove.in/library/q-food/double-cheeseburger.glb · 860 tris · 1.49×1.2×1.54 · 23 KB
+- [Egg Burned](https://models.codelove.in/models/q-food-egg-burned/) — https://models.codelove.in/library/q-food/egg-burned.glb · 101 tris · 1.19×0.11×1.12 · 5 KB
+- [Egg Fried](https://models.codelove.in/models/q-food-egg-fried/) — https://models.codelove.in/library/q-food/egg-fried.glb · 101 tris · 1.19×0.11×1.12 · 5 KB
+- [Egg Whole](https://models.codelove.in/models/q-food-egg-whole/) — https://models.codelove.in/library/q-food/egg-whole.glb · 288 tris · 0.36×0.47×0.36 · 8 KB
+- [Egg Whole White](https://models.codelove.in/models/q-food-egg-whole-white/) — https://models.codelove.in/library/q-food/egg-whole-white.glb · 288 tris · 0.36×0.47×0.36 · 8 KB
+- [Eggplant](https://models.codelove.in/models/q-food-eggplant/) — https://models.codelove.in/library/q-food/eggplant.glb · 368 tris · 0.96×1.75×0.72 · 10 KB
+- [Fish](https://models.codelove.in/models/q-food-fish/) — https://models.codelove.in/library/q-food/fish.glb · 438 tris · 3.2×0.3×1.06 · 13 KB
+- [Fish Bone](https://models.codelove.in/models/q-food-fish-bone/) — https://models.codelove.in/library/q-food/fish-bone.glb · 588 tris · 1.96×0.33×0.83 · 13 KB
+- [Fork](https://models.codelove.in/models/q-food-fork/) — https://models.codelove.in/library/q-food/fork.glb · 188 tris · 0.21×0.05×2.02 · 5 KB
+- [Fries](https://models.codelove.in/models/q-food-fries/) — https://models.codelove.in/library/q-food/fries.glb · 324 tris · 0.95×0.59×1.33 · 11 KB
+- [Frying Pan](https://models.codelove.in/models/q-food-frying-pan/) — https://models.codelove.in/library/q-food/frying-pan.glb · 214 tris · 1.74×0.25×2.79 · 7 KB
+- [Hotdog](https://models.codelove.in/models/q-food-hotdog/) — https://models.codelove.in/library/q-food/hotdog.glb · 988 tris · 0.79×0.41×1.66 · 24 KB
+- [Hotdog Bun](https://models.codelove.in/models/q-food-hotdog-bun/) — https://models.codelove.in/library/q-food/hotdog-bun.glb · 488 tris · 0.79×0.41×1.64 · 12 KB
+- [Ice Cream 1](https://models.codelove.in/models/q-food-ice-cream-1/) — https://models.codelove.in/library/q-food/ice-cream-1.glb · 466 tris · 0.7×1.2×0.7 · 14 KB
+- [Ice Cream 2](https://models.codelove.in/models/q-food-ice-cream-2/) — https://models.codelove.in/library/q-food/ice-cream-2.glb · 638 tris · 0.73×1.57×0.73 · 19 KB
+- [Ice Cream 3](https://models.codelove.in/models/q-food-ice-cream-3/) — https://models.codelove.in/library/q-food/ice-cream-3.glb · 1,278 tris · 0.52×0.93×0.52 · 28 KB
+- [Ice Cream 4](https://models.codelove.in/models/q-food-ice-cream-4/) — https://models.codelove.in/library/q-food/ice-cream-4.glb · 1,498 tris · 0.52×1.18×0.52 · 32 KB
+- [Ice Cream Cone](https://models.codelove.in/models/q-food-ice-cream-cone/) — https://models.codelove.in/library/q-food/ice-cream-cone.glb · 348 tris · 0.55×0.81×0.55 · 9 KB
+- [Ice Cream Cone2](https://models.codelove.in/models/q-food-ice-cream-cone2/) — https://models.codelove.in/library/q-food/ice-cream-cone2.glb · 1,076 tris · 0.47×0.63×0.45 · 21 KB
+- [Jar Large](https://models.codelove.in/models/q-food-jar-large/) — https://models.codelove.in/library/q-food/jar-large.glb · 216 tris · 0.63×0.64×0.6 · 8 KB
+- [Ketchup Bottle](https://models.codelove.in/models/q-food-ketchup-bottle/) — https://models.codelove.in/library/q-food/ketchup-bottle.glb · 236 tris · 0.5×1.53×0.5 · 6 KB
+- [Ketchup Mustard](https://models.codelove.in/models/q-food-ketchup-mustard/) — https://models.codelove.in/library/q-food/ketchup-mustard.glb · 720 tris · 0.16×0.11×1.28 · 16 KB
+- [Knife](https://models.codelove.in/models/q-food-knife/) — https://models.codelove.in/library/q-food/knife.glb · 112 tris · 0.16×0.03×2.01 · 4 KB
+- [Lettuce](https://models.codelove.in/models/q-food-lettuce/) — https://models.codelove.in/library/q-food/lettuce.glb · 620 tris · 1.79×0.23×1.68 · 17 KB
+- [Lettuce Whole](https://models.codelove.in/models/q-food-lettuce-whole/) — https://models.codelove.in/library/q-food/lettuce-whole.glb · 592 tris · 1.66×1.37×1.66 · 14 KB
+- [Mayo Bottle](https://models.codelove.in/models/q-food-mayo-bottle/) — https://models.codelove.in/library/q-food/mayo-bottle.glb · 236 tris · 0.5×1.53×0.5 · 6 KB
+- [Mushroom](https://models.codelove.in/models/q-food-mushroom/) — https://models.codelove.in/library/q-food/mushroom.glb · 92 tris · 0.36×0.41×0.41 · 4 KB
+- [Mushroom Sliced](https://models.codelove.in/models/q-food-mushroom-sliced/) — https://models.codelove.in/library/q-food/mushroom-sliced.glb · 92 tris · 0.41×0.18×0.42 · 5 KB
+- [Mustard Bottle](https://models.codelove.in/models/q-food-mustard-bottle/) — https://models.codelove.in/library/q-food/mustard-bottle.glb · 236 tris · 0.5×1.53×0.5 · 6 KB
+- [Orange](https://models.codelove.in/models/q-food-orange/) — https://models.codelove.in/library/q-food/orange.glb · 208 tris · 0.74×0.74×0.74 · 7 KB
+- [Pancake](https://models.codelove.in/models/q-food-pancake/) — https://models.codelove.in/library/q-food/pancake.glb · 378 tris · 1.44×0.26×1.44 · 12 KB
+- [Pancakes Stack](https://models.codelove.in/models/q-food-pancakes-stack/) — https://models.codelove.in/library/q-food/pancakes-stack.glb · 896 tris · 1.58×0.64×1.62 · 21 KB
+- [Peanut Butter](https://models.codelove.in/models/q-food-peanut-butter/) — https://models.codelove.in/library/q-food/peanut-butter.glb · 216 tris · 0.47×0.72×0.45 · 8 KB
+- [Peanut Butter 2](https://models.codelove.in/models/q-food-peanut-butter-2/) — https://models.codelove.in/library/q-food/peanut-butter-2.glb · 216 tris · 0.47×0.72×0.45 · 8 KB
+- [Pepper Green](https://models.codelove.in/models/q-food-pepper-green/) — https://models.codelove.in/library/q-food/pepper-green.glb · 808 tris · 0.67×1.12×0.71 · 19 KB
+- [Pepper Red](https://models.codelove.in/models/q-food-pepper-red/) — https://models.codelove.in/library/q-food/pepper-red.glb · 808 tris · 0.67×1.11×0.71 · 19 KB
+- [Pizza](https://models.codelove.in/models/q-food-pizza/) — https://models.codelove.in/library/q-food/pizza.glb · 1,200 tris · 3.37×0.16×3.36 · 22 KB
+- [Pizza Burned](https://models.codelove.in/models/q-food-pizza-burned/) — https://models.codelove.in/library/q-food/pizza-burned.glb · 392 tris · 1.07×0.11×1.16 · 11 KB
+- [Pizza Slice](https://models.codelove.in/models/q-food-pizza-slice/) — https://models.codelove.in/library/q-food/pizza-slice.glb · 392 tris · 1.07×0.11×1.16 · 11 KB
+- [Plate](https://models.codelove.in/models/q-food-plate/) — https://models.codelove.in/library/q-food/plate.glb · 156 tris · 1.74×0.26×1.83 · 5 KB
+- [Plate Square](https://models.codelove.in/models/q-food-plate-square/) — https://models.codelove.in/library/q-food/plate-square.glb · 204 tris · 1.64×0.13×1.64 · 6 KB
+- [Plate2](https://models.codelove.in/models/q-food-plate2/) — https://models.codelove.in/library/q-food/plate2.glb · 196 tris · 1.97×0.22×2.08 · 6 KB
+- [Popsicle Chocolate](https://models.codelove.in/models/q-food-popsicle-chocolate/) — https://models.codelove.in/library/q-food/popsicle-chocolate.glb · 84 tris · 0.29×0.99×0.08 · 5 KB
+- [Popsicle Multiple](https://models.codelove.in/models/q-food-popsicle-multiple/) — https://models.codelove.in/library/q-food/popsicle-multiple.glb · 120 tris · 0.29×0.99×0.08 · 8 KB
+- [Popsicle Strawberry](https://models.codelove.in/models/q-food-popsicle-strawberry/) — https://models.codelove.in/library/q-food/popsicle-strawberry.glb · 84 tris · 0.29×0.99×0.08 · 5 KB
+- [Pumpkin](https://models.codelove.in/models/q-food-pumpkin/) — https://models.codelove.in/library/q-food/pumpkin.glb · 644 tris · 1.5×0.93×1.51 · 16 KB
+- [Sashimi Salmon](https://models.codelove.in/models/q-food-sashimi-salmon/) — https://models.codelove.in/library/q-food/sashimi-salmon.glb · 160 tris · 0.6×0.15×0.27 · 7 KB
+- [Sashimi Salmon2](https://models.codelove.in/models/q-food-sashimi-salmon2/) — https://models.codelove.in/library/q-food/sashimi-salmon2.glb · 160 tris · 0.6×0.15×0.27 · 7 KB
+- [Sausage Cooked](https://models.codelove.in/models/q-food-sausage-cooked/) — https://models.codelove.in/library/q-food/sausage-cooked.glb · 140 tris · 0.24×0.24×1.66 · 5 KB
+- [Sausage Raw](https://models.codelove.in/models/q-food-sausage-raw/) — https://models.codelove.in/library/q-food/sausage-raw.glb · 140 tris · 0.24×0.24×1.66 · 5 KB
+- [Soda](https://models.codelove.in/models/q-food-soda/) — https://models.codelove.in/library/q-food/soda.glb · 472 tris · 0.91×1.92×0.91 · 11 KB
+- [Soy Sauce](https://models.codelove.in/models/q-food-soy-sauce/) — https://models.codelove.in/library/q-food/soy-sauce.glb · 60 tris · 0.6×0.28×0.6 · 5 KB
+- [Spoon](https://models.codelove.in/models/q-food-spoon/) — https://models.codelove.in/library/q-food/spoon.glb · 128 tris · 0.39×0.08×1.89 · 6 KB
+- [Steak](https://models.codelove.in/models/q-food-steak/) — https://models.codelove.in/library/q-food/steak.glb · 412 tris · 1.32×0.34×1.91 · 11 KB
+- [Steak Burned](https://models.codelove.in/models/q-food-steak-burned/) — https://models.codelove.in/library/q-food/steak-burned.glb · 412 tris · 1.32×0.34×1.91 · 11 KB
+- [Sushi Nigiri Octopus](https://models.codelove.in/models/q-food-sushi-nigiri-octopus/) — https://models.codelove.in/library/q-food/sushi-nigiri-octopus.glb · 648 tris · 0.76×0.35×0.27 · 17 KB
+- [Sushi Nigiri1](https://models.codelove.in/models/q-food-sushi-nigiri1/) — https://models.codelove.in/library/q-food/sushi-nigiri1.glb · 196 tris · 0.6×0.23×0.27 · 7 KB
+- [Sushi Nigiri2](https://models.codelove.in/models/q-food-sushi-nigiri2/) — https://models.codelove.in/library/q-food/sushi-nigiri2.glb · 196 tris · 0.6×0.23×0.27 · 9 KB
+- [Sushi Roll1](https://models.codelove.in/models/q-food-sushi-roll1/) — https://models.codelove.in/library/q-food/sushi-roll1.glb · 140 tris · 0.29×0.15×0.29 · 7 KB
+- [Sushi Roll2](https://models.codelove.in/models/q-food-sushi-roll2/) — https://models.codelove.in/library/q-food/sushi-roll2.glb · 140 tris · 0.29×0.15×0.29 · 8 KB
+- [Tentacle](https://models.codelove.in/models/q-food-tentacle/) — https://models.codelove.in/library/q-food/tentacle.glb · 612 tris · 0.76×0.28×0.27 · 15 KB
+- [Tomato](https://models.codelove.in/models/q-food-tomato/) — https://models.codelove.in/library/q-food/tomato.glb · 344 tris · 0.75×0.63×0.75 · 10 KB
+- [Tomato Slice](https://models.codelove.in/models/q-food-tomato-slice/) — https://models.codelove.in/library/q-food/tomato-slice.glb · 670 tris · 0.81×0.08×0.67 · 14 KB
+- [Turnip](https://models.codelove.in/models/q-food-turnip/) — https://models.codelove.in/library/q-food/turnip.glb · 976 tris · 1.25×2.39×1.23 · 22 KB
+- [Waffle](https://models.codelove.in/models/q-food-waffle/) — https://models.codelove.in/library/q-food/waffle.glb · 1,112 tris · 1.13×0.23×1.53 · 20 KB

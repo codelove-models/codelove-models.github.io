@@ -1,6 +1,6 @@
-# Tomb Chaser 1 — 53 free 3D models (Buildings 30, Nature 2, Trees 1, Ghosts 1, God of War 3, Props 16)
+# Tomb Chaser 1 — 53 free 3D models (Characters 3, Buildings 30, Nature 2, Trees 1, Ghosts 1, Props 16)
 
-> Part of models.codelove.in (https://models.codelove.in/), 6,792 free 3D models. License: CC0 1.0 — public domain — No attribution required.
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC0 1.0 — public domain — No attribution required.
 
 - Collection page: https://models.codelove.in/models/collection/tomb-chaser-1/
 - Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/tomb-chaser-1.json)
@@ -14,6 +14,12 @@
 Each line: name and model page — .glb URL · triangles · size · file size, then notes. Total 4.2 MB.
 
 ## Models
+
+### Characters (3)
+
+- [God Anubis Art](https://models.codelove.in/models/tomb-chaser-1-god-anubis-art/) — https://models.codelove.in/library/tomb-chaser-1/god-anubis-art.glb · 1,468 tris · 1.28×2.29×1.8 · 31 KB
+- [God Bastet Art](https://models.codelove.in/models/tomb-chaser-1-god-bastet-art/) — https://models.codelove.in/library/tomb-chaser-1/god-bastet-art.glb · 1,222 tris · 0.81×1.75×1.44 · 28 KB
+- [God Ra Art](https://models.codelove.in/models/tomb-chaser-1-god-ra-art/) — https://models.codelove.in/library/tomb-chaser-1/god-ra-art.glb · 1,650 tris · 1.14×2.68×1.55 · 34 KB
 
 ### Buildings (30)
 
@@ -60,12 +66,6 @@ Each line: name and model page — .glb URL · triangles · size · file size, t
 ### Ghosts (1)
 
 - [Ghost Armature](https://models.codelove.in/models/tomb-chaser-1-ghost-armature/) — https://models.codelove.in/library/tomb-chaser-1/ghost-armature.glb · 4,172 tris · 1.55×1.22×0.39 · 120 KB · rigged · 1 animation inside
-
-### God of War (3)
-
-- [God Anubis Art](https://models.codelove.in/models/tomb-chaser-1-god-anubis-art/) — https://models.codelove.in/library/tomb-chaser-1/god-anubis-art.glb · 1,468 tris · 1.28×2.29×1.8 · 31 KB
-- [God Bastet Art](https://models.codelove.in/models/tomb-chaser-1-god-bastet-art/) — https://models.codelove.in/library/tomb-chaser-1/god-bastet-art.glb · 1,222 tris · 0.81×1.75×1.44 · 28 KB
-- [God Ra Art](https://models.codelove.in/models/tomb-chaser-1-god-ra-art/) — https://models.codelove.in/library/tomb-chaser-1/god-ra-art.glb · 1,650 tris · 1.14×2.68×1.55 · 34 KB
 
 ### Props (16)
 

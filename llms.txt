@@ -1,13 +1,13 @@
-# models.codelove.in — 6,792 free 3D models (GLB)
+# models.codelove.in — 8,715 free 3D models (GLB)
 
-> A free library of 6,792 ready-to-use 3D models: 115 rigged human characters with 20 animation clips, animals, vehicles, buildings, furniture, food, nature, trees, space, weapons and game kits. Every model is one glTF 2.0 binary file (.glb) with a direct download URL — no sign-up, no API key — and free for personal and commercial use (MIT, CC0 or public domain; a few hairstyles are CC BY / CC BY-ND and need credit).
+> A free library of 8,715 ready-to-use 3D models: 115 rigged human characters with 20 animation clips, animals, vehicles, buildings, furniture, food, nature, trees, space, weapons and game kits. Every model is one glTF 2.0 binary file (.glb) with a direct download URL — no sign-up, no API key — and free for personal and commercial use (MIT, CC0 or public domain; a few hairstyles are CC BY / CC BY-ND and need credit).
 
 Site: https://models.codelove.in/ · Made by Gowtham
 
 Use it when you need:
 - free 3D models or game assets for three.js, react-three-fiber, Babylon.js, A-Frame or WebXR projects (other glTF engines too — see Using the files);
 - low-poly kits to build cities, roads, dungeons, castles, pirate islands, farms, restaurants or space bases;
-- rigged, animated people (adults, children, professions) and animals — 275 rigged models in all;
+- rigged, animated people (adults, children, professions) and animals — 400 rigged models in all;
 - models an AI coding agent can load by URL straight into a prototype.
 
 ## Find models without crawling the site
@@ -39,7 +39,7 @@ scene.add(gltf.scene);
 ## Licenses
 
 - MIT License — 142 models and all 20 animation clips: Keep the included license file with the model when you ship or share it. https://opensource.org/licenses/MIT
-- CC0 1.0 — public domain — 6,392 models: No attribution required. https://creativecommons.org/publicdomain/zero/1.0/
+- CC0 1.0 — public domain — 8,315 models: No attribution required. https://creativecommons.org/publicdomain/zero/1.0/
 - Public domain — 244 models: No attribution required; don't use insignia or logos shown on the model to imply endorsement. https://creativecommons.org/publicdomain/mark/1.0/
 - CC BY 4.0 — 11 models: Credit the author (named on the model page, in the file and in ATTRIBUTION.txt) when you use or share it. https://creativecommons.org/licenses/by/4.0/
 - CC BY-ND 4.0 — 3 models: Credit the author (named on the model page, in the file and in ATTRIBUTION.txt) when you use or share it, and share only unmodified copies. https://creativecommons.org/licenses/by-nd/4.0/
@@ -48,38 +48,52 @@ Every model page names its license; the full texts and a per-collection table ar
 
 ## Categories
 
-- [Characters](https://models.codelove.in/models/category/characters/): 165 models — Rigged people, professions and stylized characters
-- [Animals](https://models.codelove.in/models/category/animals/): 114 models — Farm animals, pets, birds and creatures
-- [Vehicles](https://models.codelove.in/models/category/vehicles/): 472 models — Cars, trucks, trains, boats and karts
-- [Buildings](https://models.codelove.in/models/category/buildings/): 1,857 models — Houses, city blocks, castles and roads
-- [Furniture](https://models.codelove.in/models/category/furniture/): 278 models — Home, kitchen, office and outdoor furniture
-- [Food](https://models.codelove.in/models/category/food/): 350 models — Meals, fruit, drinks and restaurant props
-- [Nature](https://models.codelove.in/models/category/nature/): 446 models — Plants, flowers, rocks and terrain
-- [Trees](https://models.codelove.in/models/category/trees/): 153 models — Oaks, pines, palms, autumn and snowy trees
-- [Space](https://models.codelove.in/models/category/space/): 586 models — Spacecraft, rovers, planets and space bases
-- [Weapons](https://models.codelove.in/models/category/weapons/): 105 models — Swords, shields, bows, blasters and siege engines
-- [Skeletons](https://models.codelove.in/models/category/skeletons/): 18 models — Undead skeleton warriors, mages, rogues and dungeon armaments
-- [Ghosts](https://models.codelove.in/models/category/ghosts/): 13 models — Spooky ghosts, haunting spirits and floating phantoms for horror and Halloween games
-- [Bikes](https://models.codelove.in/models/category/bikes/): 10 models — Motorcycles, racing road bikes, choppers, and urban cycles
+- [Characters](https://models.codelove.in/models/category/characters/): 258 models — Rigged people, professions and stylized characters
+- [Animals](https://models.codelove.in/models/category/animals/): 138 models — Farm animals, pets, birds and creatures
+- [Vehicles](https://models.codelove.in/models/category/vehicles/): 494 models — Cars, trucks, trains, boats and karts
+- [Buildings](https://models.codelove.in/models/category/buildings/): 2,214 models — Houses, city blocks, castles and roads
+- [Furniture](https://models.codelove.in/models/category/furniture/): 424 models — Home, kitchen, office and outdoor furniture
+- [Food](https://models.codelove.in/models/category/food/): 453 models — Meals, fruit, drinks and restaurant props
+- [Nature](https://models.codelove.in/models/category/nature/): 680 models — Plants, flowers, rocks and terrain
+- [Trees](https://models.codelove.in/models/category/trees/): 308 models — Oaks, pines, palms, autumn and snowy trees
+- [Space](https://models.codelove.in/models/category/space/): 876 models — Spacecraft, rovers, planets and space bases
+- [Weapons](https://models.codelove.in/models/category/weapons/): 281 models — Swords, shields, bows, blasters and siege engines
+- [Skeletons](https://models.codelove.in/models/category/skeletons/): 19 models — Undead skeleton warriors, mages, rogues and dungeon armaments
+- [Ghosts](https://models.codelove.in/models/category/ghosts/): 14 models — Spooky ghosts, haunting spirits and floating phantoms for horror and Halloween games
+- [Bikes](https://models.codelove.in/models/category/bikes/): 12 models — Motorcycles, racing road bikes, choppers, and urban cycles
 - [Gaming](https://models.codelove.in/models/category/gaming/): 23 models — Arcade machines, combat soldiers, battle arenas and RPG loot
 - [Hair](https://models.codelove.in/models/category/hair/): 6 models — Long, bob, bun and anime hairstyles by Sketchfab artists (credit the author)
-- [God of War](https://models.codelove.in/models/category/god-of-war/): 17 models — Kratos, Spartan champions, archers and mythological deities
-- [Props](https://models.codelove.in/models/category/props/): 2,179 models — Game kits, dungeons, tools and decorations
+- [Props](https://models.codelove.in/models/category/props/): 2,515 models — Game kits, dungeons, tools and decorations
 
 ## Collections
 
+- [Animated Characters](https://models.codelove.in/llms/q-animated-characters.md): 52 models · Characters · CC0
 - [Animated Characters Protagonists](https://models.codelove.in/llms/animated-characters-protagonists.md): 4 models · Characters · CC0
 - [Animated Characters Retro](https://models.codelove.in/llms/animated-characters-retro.md): 4 models · Characters · CC0
 - [Animated Characters Survivors](https://models.codelove.in/llms/animated-characters-survivors.md): 4 models · Characters · CC0
+- [Animated Human](https://models.codelove.in/llms/q-animated-human.md): 1 model · Characters · CC0
+- [Animated Mechs](https://models.codelove.in/llms/q-mechs.md): 4 models · Characters · CC0
+- [Animated Monsters](https://models.codelove.in/llms/q-monsters.md): 4 models · Characters 3, Skeletons 1 · CC0
+- [Animated Robot](https://models.codelove.in/llms/q-robot.md): 1 model · Characters · CC0
 - [Blocky Characters](https://models.codelove.in/llms/blocky-characters.md): 18 models · Characters · CC0
+- [Cute Monsters](https://models.codelove.in/llms/q-cute-monsters.md): 21 models · Characters 20, Ghosts 1 · CC0
 - [Rigged Adults](https://models.codelove.in/llms/rigged-adults.md): 40 models · Characters · MIT
 - [Rigged Children](https://models.codelove.in/llms/rigged-children.md): 4 models · Characters · MIT
 - [Rigged Professions](https://models.codelove.in/llms/rigged-professions.md): 71 models · Characters · MIT
+- [RPG Characters](https://models.codelove.in/llms/q-rpg-characters.md): 12 models · Characters 6, Weapons 6 · CC0
+- [Spartan Warriors](https://models.codelove.in/llms/warriors.md): 2 models · Characters · MIT
+- [Animated Animals](https://models.codelove.in/llms/q-animals-2.md): 5 models · Animals · CC0
+- [Animated Fish](https://models.codelove.in/llms/q-fish.md): 7 models · Animals · CC0
 - [Cube Pets](https://models.codelove.in/llms/cube-pets.md): 24 models · Animals · CC0
+- [Farm Animals](https://models.codelove.in/llms/q-farm-animals.md): 7 models · Animals · CC0
+- [Low Poly Animals](https://models.codelove.in/llms/q-animals.md): 5 models · Animals · CC0
 - [Rigged Animals](https://models.codelove.in/llms/rigged-animals.md): 25 models · Animals · MIT
 - [Xyz](https://models.codelove.in/llms/xyz.md): 60 models · Animals · CC0
 - [Car Kit](https://models.codelove.in/llms/car-kit.md): 50 models · Vehicles 45, Bikes 5 · CC0
+- [Low Poly Cars](https://models.codelove.in/llms/q-cars.md): 6 models · Vehicles · CC0
+- [Public Transport](https://models.codelove.in/llms/q-public-transport.md): 12 models · Vehicles 10, Bikes 2 · CC0
 - [Racing Kit](https://models.codelove.in/llms/racing-kit.md): 112 models · Vehicles 110, Trees 2 · CC0
+- [Ships](https://models.codelove.in/llms/q-ships.md): 6 models · Vehicles · CC0
 - [Toy Car Kit](https://models.codelove.in/llms/toy-car-kit.md): 157 models · Vehicles 155, Trees 2 · CC0
 - [Train Kit](https://models.codelove.in/llms/train-kit.md): 103 models · Vehicles · CC0
 - [Watercraft Kit](https://models.codelove.in/llms/watercraft-kit.md): 46 models · Vehicles · CC0
@@ -98,9 +112,14 @@ Every model page names its license; the full texts and a per-collection table ar
 - [Crystal Crossroads](https://models.codelove.in/llms/crystal-crossroads.md): 64 models · Buildings 22, Furniture 15, Nature 14, Props 13 · CC0
 - [Factory Kit](https://models.codelove.in/llms/factory-kit.md): 143 models · Buildings · CC0
 - [Fantasy Town Kit](https://models.codelove.in/llms/fantasy-town-kit.md): 167 models · Buildings 162, Trees 5 · CC0
+- [Low Poly Buildings](https://models.codelove.in/llms/q-buildings-2.md): 10 models · Buildings · CC0
+- [Medieval Village](https://models.codelove.in/llms/q-medieval-village.md): 44 models · Buildings · CC0
+- [Medieval Village Megakit](https://models.codelove.in/llms/q-medieval-megakit.md): 176 models · Buildings · CC0
 - [Modular Buildings](https://models.codelove.in/llms/modular-buildings.md): 108 models · Buildings · CC0
+- [Modular Street](https://models.codelove.in/llms/q-street.md): 25 models · Buildings · CC0
 - [Retro Urban Kit](https://models.codelove.in/llms/retro-urban-kit.md): 124 models · Buildings 117, Trees 7 · CC0
-- [Tomb Chaser 1](https://models.codelove.in/llms/tomb-chaser-1.md): 53 models · Buildings 30, Nature 2, Trees 1, Ghosts 1, God of War 3, Props 16 · CC0
+- [Textured Buildings](https://models.codelove.in/llms/q-buildings.md): 102 models · Buildings · CC0
+- [Tomb Chaser 1](https://models.codelove.in/llms/tomb-chaser-1.md): 53 models · Characters 3, Buildings 30, Nature 2, Trees 1, Ghosts 1, Props 16 · CC0
 - [Tomb Chaser 2](https://models.codelove.in/llms/tomb-chaser-2.md): 50 models · Buildings 26, Nature 10, Props 14 · CC0
 - [Towers](https://models.codelove.in/llms/towers.md): 89 models · Buildings 46, Nature 20, Trees 3, Props 20 · CC0
 - [Transit](https://models.codelove.in/llms/transit.md): 23 models · Vehicles 2, Buildings 17, Furniture 1, Nature 3 · CC0
@@ -108,13 +127,24 @@ Every model page names its license; the full texts and a per-collection table ar
 - [Avatar Show](https://models.codelove.in/llms/avatar-show.md): 47 models · Buildings 10, Furniture 17, Food 3, Nature 3, Props 14 · CC0
 - [Furniture Bits](https://models.codelove.in/llms/furniture-bits.md): 53 models · Furniture · CC0
 - [Furniture Kit](https://models.codelove.in/llms/furniture-kit.md): 140 models · Furniture · CC0
+- [House Interior](https://models.codelove.in/llms/q-house-interior.md): 123 models · Furniture · CC0
+- [Low Poly Furniture](https://models.codelove.in/llms/q-furniture.md): 23 models · Furniture · CC0
 - [Mini Market](https://models.codelove.in/llms/mini-market.md): 20 models · Furniture · CC0
 - [Food Kit](https://models.codelove.in/llms/food-kit.md): 200 models · Food · CC0
 - [Restaurant Bits](https://models.codelove.in/llms/restaurant-bits.md): 144 models · Food · CC0
+- [Ultimate Food Pack](https://models.codelove.in/llms/q-food.md): 103 models · Food · CC0
+- [Crops](https://models.codelove.in/llms/q-crops.md): 102 models · Nature 96, Trees 6 · CC0
 - [Mini Forest](https://models.codelove.in/llms/mini-forest.md): 22 models · Nature 18, Trees 2, Weapons 2 · CC0
 - [Momus Park](https://models.codelove.in/llms/momuspark.md): 72 models · Animals 5, Buildings 9, Furniture 10, Nature 37, Trees 4, Props 7 · CC0
 - [Nature Kit](https://models.codelove.in/llms/nature-kit.md): 329 models · Nature 268, Trees 61 · CC0
+- [Nature Pack Vol. 3](https://models.codelove.in/llms/q-nature-3.md): 13 models · Nature 9, Trees 4 · CC0
+- [Stylized Nature Megakit](https://models.codelove.in/llms/q-stylized-nature.md): 68 models · Nature 48, Trees 20 · CC0
+- [Ultimate Nature Pack](https://models.codelove.in/llms/q-nature.md): 150 models · Nature 81, Trees 69 · CC0
+- [Fantasy Trees & Bushes](https://models.codelove.in/llms/q-fantasy-trees.md): 11 models · Trees · CC0
+- [Stylized Trees](https://models.codelove.in/llms/q-stylized-trees.md): 45 models · Trees · CC0
 - [Astronaut Gear](https://models.codelove.in/llms/gear.md): 11 models · Space · Public domain
+- [Modular Sci-Fi](https://models.codelove.in/llms/q-scifi.md): 91 models · Space 89, Weapons 2 · CC0
+- [Modular Sci-Fi Megakit](https://models.codelove.in/llms/q-scifi-megakit.md): 190 models · Space · CC0
 - [Modular Space Kit](https://models.codelove.in/llms/modular-space-kit.md): 40 models · Space · CC0
 - [Planets & Small Bodies](https://models.codelove.in/llms/planets.md): 20 models · Space · Public domain
 - [Rockets & Crewed Craft](https://models.codelove.in/llms/crewed.md): 28 models · Space 26, Weapons 2 · Public domain
@@ -123,20 +153,27 @@ Every model page names its license; the full texts and a per-collection table ar
 - [Space Base Bits](https://models.codelove.in/llms/space-base-bits.md): 57 models · Space · CC0
 - [Space Kit](https://models.codelove.in/llms/space-kit.md): 153 models · Space 149, Weapons 4 · CC0
 - [Space Station Kit](https://models.codelove.in/llms/space-station-kit.md): 97 models · Space · CC0
+- [Ultimate Spaceships](https://models.codelove.in/llms/q-spaceships.md): 11 models · Space · CC0
+- [Animated FPS Guns](https://models.codelove.in/llms/q-fps-guns.md): 6 models · Weapons · CC0
 - [Blaster Kit](https://models.codelove.in/llms/blaster-kit.md): 40 models · Weapons · CC0
 - [Character Pack Adventures](https://models.codelove.in/llms/character-pack-adventures.md): 32 models · Characters 5, Weapons 23, Props 4 · CC0
+- [Medieval Weapons](https://models.codelove.in/llms/q-medieval-weapons.md): 24 models · Weapons · CC0
+- [Pirate Pack](https://models.codelove.in/llms/q-pirate.md): 8 models · Weapons 5, Props 3 · CC0
+- [Steampunk Turrets](https://models.codelove.in/llms/q-turrets.md): 37 models · Weapons · CC0
+- [Ultimate Gun Pack](https://models.codelove.in/llms/q-guns.md): 55 models · Weapons · CC0
 - [Character Pack Skeletons](https://models.codelove.in/llms/character-pack-skeletons.md): 17 models · Skeletons · CC0
 - [Ghosts](https://models.codelove.in/llms/ghosts.md): 11 models · Ghosts · CC BY / CC0 / CC BY-ND
 - [Bikes & Motorcycles](https://models.codelove.in/llms/bikes.md): 4 models · Bikes · CC0
 - [Gaming & Esports](https://models.codelove.in/llms/gaming.md): 3 models · Gaming · CC0
 - [Mini Arcade](https://models.codelove.in/llms/mini-arcade.md): 20 models · Gaming · CC0
 - [Hairstyles & Hair Packs](https://models.codelove.in/llms/hair.md): 6 models · Hair · CC BY / CC BY-ND
-- [God of War](https://models.codelove.in/llms/god-of-war.md): 14 models · God of War · CC0 / MIT
+- [Animated Knight](https://models.codelove.in/llms/q-knight.md): 9 models · Characters 1, Weapons 3, Props 5 · CC0
 - [Avatar Garden](https://models.codelove.in/llms/avatar-garden.md): 125 models · Buildings 19, Nature 47, Trees 8, Space 2, Props 49 · CC0
 - [Christmas](https://models.codelove.in/llms/christmas.md): 40 models · Buildings 13, Furniture 3, Nature 1, Trees 2, Props 21 · CC0
 - [Chromatic Chaos](https://models.codelove.in/llms/chromatic-chaos.md): 49 models · Buildings 10, Nature 1, Props 38 · CC0
 - [Coaster Kit](https://models.codelove.in/llms/coaster-kit.md): 183 models · Trees 2, Props 181 · CC0
 - [Dungeon Remastered](https://models.codelove.in/llms/dungeon-remastered.md): 203 models · Weapons 3, Props 200 · CC0
+- [Fantasy Props Megakit](https://models.codelove.in/llms/q-fantasy-props.md): 94 models · Weapons 4, Props 90 · CC0
 - [Graveyard Kit](https://models.codelove.in/llms/graveyard-kit.md): 91 models · Trees 4, Skeletons 1, Ghosts 1, Props 85 · CC0
 - [Halloween Bits](https://models.codelove.in/llms/halloween-bits.md): 63 models · Trees 10, Props 53 · CC0
 - [Hexagon Kit](https://models.codelove.in/llms/hexagon-kit.md): 72 models · Trees 1, Props 71 · CC0
@@ -150,14 +187,19 @@ Every model page names its license; the full texts and a per-collection table ar
 - [Mini Skate](https://models.codelove.in/llms/mini-skate.md): 20 models · Bikes 1, Props 19 · CC0
 - [Minigolf Kit](https://models.codelove.in/llms/minigolf-kit.md): 126 models · Props · CC0
 - [Modular Cave Kit](https://models.codelove.in/llms/modular-cave-kit.md): 40 models · Props · CC0
+- [Modular Dungeon](https://models.codelove.in/llms/q-dungeon.md): 48 models · Weapons 1, Props 47 · CC0
 - [Modular Dungeon Kit](https://models.codelove.in/llms/modular-dungeon-kit.md): 39 models · Props · CC0
 - [Pirate Kit](https://models.codelove.in/llms/pirate-kit.md): 72 models · Trees 4, Weapons 3, Props 65 · CC0
 - [Platformer Kit](https://models.codelove.in/llms/platformer-kit.md): 153 models · Trees 6, Props 147 · CC0
+- [Posed People](https://models.codelove.in/llms/q-posed-people.md): 28 models · Props · CC0
 - [Prototype Bits](https://models.codelove.in/llms/prototype-bits.md): 72 models · Props · CC0
 - [Prototype Kit](https://models.codelove.in/llms/prototype-kit.md): 145 models · Weapons 2, Props 143 · CC0
 - [Retro Booth](https://models.codelove.in/llms/retro-booth.md): 54 models · Characters 3, Buildings 22, Props 29 · CC0
 - [Retro Fantasy Kit](https://models.codelove.in/llms/retro-fantasy-kit.md): 105 models · Trees 2, Props 103 · CC0
+- [RPG Items](https://models.codelove.in/llms/q-rpg-items.md): 106 models · Weapons 14, Props 92 · CC0
+- [Sci-Fi Essentials](https://models.codelove.in/llms/q-scifi-essentials.md): 37 models · Weapons 10, Props 27 · CC0
 - [Survival Kit](https://models.codelove.in/llms/survival-kit.md): 80 models · Trees 4, Props 76 · CC0
+- [Survival Pack](https://models.codelove.in/llms/q-survival.md): 53 models · Weapons 9, Props 44 · CC0
 - [Tower Defense Kit](https://models.codelove.in/llms/tower-defense-kit.md): 160 models · Trees 4, Weapons 12, Props 144 · CC0
 
 ## Optional

@@ -1,6 +1,6 @@
 # Rockets & Crewed Craft — 28 free 3D models (Space 26, Weapons 2)
 
-> Part of models.codelove.in (https://models.codelove.in/), 6,792 free 3D models. License: Public domain — No attribution required; don't use insignia or logos shown on the model to imply endorsement.
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: Public domain — No attribution required; don't use insignia or logos shown on the model to imply endorsement.
 
 - Collection page: https://models.codelove.in/models/collection/crewed/
 - Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/crewed.json)

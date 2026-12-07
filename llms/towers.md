@@ -1,6 +1,6 @@
 # Towers — 89 free 3D models (Buildings 46, Nature 20, Trees 3, Props 20)
 
-> Part of models.codelove.in (https://models.codelove.in/), 6,792 free 3D models. License: CC0 1.0 — public domain — No attribution required.
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC0 1.0 — public domain — No attribution required.
 
 - Collection page: https://models.codelove.in/models/collection/towers/
 - Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/towers.json)

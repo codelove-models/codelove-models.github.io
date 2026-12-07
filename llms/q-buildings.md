@@ -1,0 +1,119 @@
+# Textured Buildings — 102 free 3D models (Buildings)
+
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC0 1.0 — public domain — No attribution required.
+
+- Collection page: https://models.codelove.in/models/collection/q-buildings/
+- Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/q-buildings.json)
+- Every collection: https://models.codelove.in/llms.txt
+
+- Format: glTF 2.0 binary (.glb), one file per model with textures embedded, compressed with EXT_meshopt_compression and EXT_texture_webp. three.js (GLTFLoader + MeshoptDecoder; drei's useGLTF sets this up) and Babylon.js load them directly; other engines need meshopt support or a decompressed copy.
+- Size is the bounding box (width × height × depth) in glTF units, which are metres by the glTF spec; models are Y-up. A few imported models are not to real-world scale, so scale them to fit.
+- Rigged humans use a Biped skeleton (root bone Bip01; the child characters use Bip02). The 20 animation clips (10 motions: idle, look around, talk, thoughtful, wave, cheer, clap, dance, walk, run) are separate skeleton-only .glb files in a female (f_) and a male (m_) set: load a character and a clip from its set, then play the clip with THREE.AnimationMixer — the bone names match.
+- Each .glb carries its license and credit in the glTF asset block (asset.copyright, asset.extras).
+
+Each line: name and model page — .glb URL · triangles · size · file size, then notes. Total 4.3 MB.
+
+## Models
+
+- [1Story](https://models.codelove.in/models/q-buildings-1story/) — https://models.codelove.in/library/q-buildings/1story.glb · 2,824 tris · 2.15×1.67×2.17 · 41 KB
+- [1Story Base](https://models.codelove.in/models/q-buildings-1story-base/) — https://models.codelove.in/library/q-buildings/1story-base.glb · 2,120 tris · 2.15×1.62×2.17 · 32 KB
+- [1Story Gable Roof](https://models.codelove.in/models/q-buildings-1story-gable-roof/) — https://models.codelove.in/library/q-buildings/1story-gable-roof.glb · 1,684 tris · 2.1×2.02×2.38 · 27 KB
+- [1Story Gable Roof Base](https://models.codelove.in/models/q-buildings-1story-gable-roof-base/) — https://models.codelove.in/library/q-buildings/1story-gable-roof-base.glb · 1,224 tris · 2.1×2.02×2.38 · 21 KB
+- [1Story Gable Roof Mat](https://models.codelove.in/models/q-buildings-1story-gable-roof-mat/) — https://models.codelove.in/library/q-buildings/1story-gable-roof-mat.glb · 1,684 tris · 2.1×2.02×2.38 · 35 KB
+- [1Story Mat](https://models.codelove.in/models/q-buildings-1story-mat/) — https://models.codelove.in/library/q-buildings/1story-mat.glb · 2,824 tris · 2.15×1.67×2.17 · 49 KB
+- [1Story Round Roof](https://models.codelove.in/models/q-buildings-1story-round-roof/) — https://models.codelove.in/library/q-buildings/1story-round-roof.glb · 2,408 tris · 2.09×2.38×2.13 · 39 KB
+- [1Story Round Roof Base](https://models.codelove.in/models/q-buildings-1story-round-roof-base/) — https://models.codelove.in/library/q-buildings/1story-round-roof-base.glb · 2,176 tris · 2.09×2.38×2.13 · 36 KB
+- [1Story Round Roof Mat](https://models.codelove.in/models/q-buildings-1story-round-roof-mat/) — https://models.codelove.in/library/q-buildings/1story-round-roof-mat.glb · 2,408 tris · 2.09×2.38×2.13 · 43 KB
+- [1Story Sign](https://models.codelove.in/models/q-buildings-1story-sign/) — https://models.codelove.in/library/q-buildings/1story-sign.glb · 2,426 tris · 2.15×1.79×2.15 · 39 KB
+- [1Story Sign Base](https://models.codelove.in/models/q-buildings-1story-sign-base/) — https://models.codelove.in/library/q-buildings/1story-sign-base.glb · 2,120 tris · 2.15×1.67×2.15 · 35 KB
+- [1Story Sign Mat](https://models.codelove.in/models/q-buildings-1story-sign-mat/) — https://models.codelove.in/library/q-buildings/1story-sign-mat.glb · 2,426 tris · 2.15×1.79×2.15 · 48 KB
+- [2Story](https://models.codelove.in/models/q-buildings-2story/) — https://models.codelove.in/library/q-buildings/2story.glb · 3,536 tris · 2.16×2.75×2.53 · 50 KB
+- [2Story 2](https://models.codelove.in/models/q-buildings-2story-2/) — https://models.codelove.in/library/q-buildings/2story-2.glb · 4,106 tris · 2.16×2.76×2.17 · 55 KB
+- [2Story 2 Mat](https://models.codelove.in/models/q-buildings-2story-2-mat/) — https://models.codelove.in/library/q-buildings/2story-2-mat.glb · 4,106 tris · 2.16×2.76×2.17 · 64 KB
+- [2Story Balcony](https://models.codelove.in/models/q-buildings-2story-balcony/) — https://models.codelove.in/library/q-buildings/2story-balcony.glb · 4,210 tris · 2.16×2.94×2.53 · 58 KB
+- [2Story Balcony Mat](https://models.codelove.in/models/q-buildings-2story-balcony-mat/) — https://models.codelove.in/library/q-buildings/2story-balcony-mat.glb · 4,210 tris · 2.16×2.94×2.53 · 67 KB
+- [2Story Base](https://models.codelove.in/models/q-buildings-2story-base/) — https://models.codelove.in/library/q-buildings/2story-base.glb · 3,130 tris · 2.16×2.63×2.17 · 45 KB
+- [2Story Center](https://models.codelove.in/models/q-buildings-2story-center/) — https://models.codelove.in/library/q-buildings/2story-center.glb · 3,282 tris · 2.42×2.74×2.5 · 45 KB
+- [2Story Center Base](https://models.codelove.in/models/q-buildings-2story-center-base/) — https://models.codelove.in/library/q-buildings/2story-center-base.glb · 1,958 tris · 2.42×2.6×2.5 · 30 KB
+- [2Story Center Mat](https://models.codelove.in/models/q-buildings-2story-center-mat/) — https://models.codelove.in/library/q-buildings/2story-center-mat.glb · 3,282 tris · 2.42×2.74×2.5 · 52 KB
+- [2Story Columns](https://models.codelove.in/models/q-buildings-2story-columns/) — https://models.codelove.in/library/q-buildings/2story-columns.glb · 3,620 tris · 2.16×2.77×2.49 · 52 KB
+- [2Story Columns Base](https://models.codelove.in/models/q-buildings-2story-columns-base/) — https://models.codelove.in/library/q-buildings/2story-columns-base.glb · 2,562 tris · 2.16×2.7×2.49 · 38 KB
+- [2Story Columns Mat](https://models.codelove.in/models/q-buildings-2story-columns-mat/) — https://models.codelove.in/library/q-buildings/2story-columns-mat.glb · 3,620 tris · 2.16×2.77×2.49 · 61 KB
+- [2Story Double](https://models.codelove.in/models/q-buildings-2story-double/) — https://models.codelove.in/library/q-buildings/2story-double.glb · 4,062 tris · 2.42×2.75×2.53 · 56 KB
+- [2Story Double Mat](https://models.codelove.in/models/q-buildings-2story-double-mat/) — https://models.codelove.in/library/q-buildings/2story-double-mat.glb · 4,062 tris · 2.42×2.75×2.53 · 62 KB
+- [2Story Gable Roof](https://models.codelove.in/models/q-buildings-2story-gable-roof/) — https://models.codelove.in/library/q-buildings/2story-gable-roof.glb · 3,200 tris · 2.16×3.13×2.38 · 44 KB
+- [2Story Gable Roof Base](https://models.codelove.in/models/q-buildings-2story-gable-roof-base/) — https://models.codelove.in/library/q-buildings/2story-gable-roof-base.glb · 2,368 tris · 2.16×3.13×2.38 · 36 KB
+- [2Story Gable Roof Mat](https://models.codelove.in/models/q-buildings-2story-gable-roof-mat/) — https://models.codelove.in/library/q-buildings/2story-gable-roof-mat.glb · 3,200 tris · 2.16×3.13×2.38 · 53 KB
+- [2Story Mat](https://models.codelove.in/models/q-buildings-2story-mat/) — https://models.codelove.in/library/q-buildings/2story-mat.glb · 3,536 tris · 2.16×2.75×2.53 · 59 KB
+- [2Story Round Roof](https://models.codelove.in/models/q-buildings-2story-round-roof/) — https://models.codelove.in/library/q-buildings/2story-round-roof.glb · 2,714 tris · 2.11×2.9×2.13 · 44 KB
+- [2Story Round Roof Base](https://models.codelove.in/models/q-buildings-2story-round-roof-base/) — https://models.codelove.in/library/q-buildings/2story-round-roof-base.glb · 2,680 tris · 2.11×2.9×2.13 · 44 KB
+- [2Story Round Roof Mat](https://models.codelove.in/models/q-buildings-2story-round-roof-mat/) — https://models.codelove.in/library/q-buildings/2story-round-roof-mat.glb · 2,714 tris · 2.11×2.9×2.13 · 48 KB
+- [2Story Sidehouse](https://models.codelove.in/models/q-buildings-2story-sidehouse/) — https://models.codelove.in/library/q-buildings/2story-sidehouse.glb · 5,646 tris · 3.47×2.76×2.53 · 76 KB
+- [2Story Sidehouse Base](https://models.codelove.in/models/q-buildings-2story-sidehouse-base/) — https://models.codelove.in/library/q-buildings/2story-sidehouse-base.glb · 3,594 tris · 3.47×2.63×2.17 · 51 KB
+- [2Story Sidehouse Mat](https://models.codelove.in/models/q-buildings-2story-sidehouse-mat/) — https://models.codelove.in/library/q-buildings/2story-sidehouse-mat.glb · 5,646 tris · 3.47×2.76×2.53 · 84 KB
+- [2Story Sign](https://models.codelove.in/models/q-buildings-2story-sign/) — https://models.codelove.in/library/q-buildings/2story-sign.glb · 3,260 tris · 2.15×2.76×2.15 · 50 KB
+- [2Story Sign Base](https://models.codelove.in/models/q-buildings-2story-sign-base/) — https://models.codelove.in/library/q-buildings/2story-sign-base.glb · 2,652 tris · 2.15×2.63×2.15 · 43 KB
+- [2Story Sign Mat](https://models.codelove.in/models/q-buildings-2story-sign-mat/) — https://models.codelove.in/library/q-buildings/2story-sign-mat.glb · 3,260 tris · 2.15×2.76×2.15 · 57 KB
+- [2Story Slim](https://models.codelove.in/models/q-buildings-2story-slim/) — https://models.codelove.in/library/q-buildings/2story-slim.glb · 2,884 tris · 1.12×2.76×2.15 · 42 KB
+- [2Story Slim Base](https://models.codelove.in/models/q-buildings-2story-slim-base/) — https://models.codelove.in/library/q-buildings/2story-slim-base.glb · 2,364 tris · 1.12×2.63×2.15 · 35 KB
+- [2Story Slim Mat](https://models.codelove.in/models/q-buildings-2story-slim-mat/) — https://models.codelove.in/library/q-buildings/2story-slim-mat.glb · 2,884 tris · 1.12×2.76×2.15 · 50 KB
+- [2Story Stairs](https://models.codelove.in/models/q-buildings-2story-stairs/) — https://models.codelove.in/library/q-buildings/2story-stairs.glb · 4,116 tris · 2.16×2.75×2.53 · 56 KB
+- [2Story Stairs Mat](https://models.codelove.in/models/q-buildings-2story-stairs-mat/) — https://models.codelove.in/library/q-buildings/2story-stairs-mat.glb · 4,116 tris · 2.16×2.75×2.53 · 65 KB
+- [2Story Wide](https://models.codelove.in/models/q-buildings-2story-wide/) — https://models.codelove.in/library/q-buildings/2story-wide.glb · 5,044 tris · 3.83×2.75×2.25 · 63 KB
+- [2Story Wide 2Doors](https://models.codelove.in/models/q-buildings-2story-wide-2doors/) — https://models.codelove.in/library/q-buildings/2story-wide-2doors.glb · 7,838 tris · 6.83×2.75×2.25 · 92 KB
+- [2Story Wide 2Doors Base](https://models.codelove.in/models/q-buildings-2story-wide-2doors-base/) — https://models.codelove.in/library/q-buildings/2story-wide-2doors-base.glb · 3,398 tris · 6.83×2.6×2.15 · 47 KB
+- [2Story Wide 2Doors Mat](https://models.codelove.in/models/q-buildings-2story-wide-2doors-mat/) — https://models.codelove.in/library/q-buildings/2story-wide-2doors-mat.glb · 7,838 tris · 6.83×2.75×2.25 · 98 KB
+- [2Story Wide Base](https://models.codelove.in/models/q-buildings-2story-wide-base/) — https://models.codelove.in/library/q-buildings/2story-wide-base.glb · 2,456 tris · 3.83×2.6×2.25 · 36 KB
+- [2Story Wide Mat](https://models.codelove.in/models/q-buildings-2story-wide-mat/) — https://models.codelove.in/library/q-buildings/2story-wide-mat.glb · 5,044 tris · 3.83×2.75×2.25 · 70 KB
+- [3Story Balcony](https://models.codelove.in/models/q-buildings-3story-balcony/) — https://models.codelove.in/library/q-buildings/3story-balcony.glb · 5,204 tris · 2.16×4.21×2.51 · 66 KB
+- [3Story Balcony Mat](https://models.codelove.in/models/q-buildings-3story-balcony-mat/) — https://models.codelove.in/library/q-buildings/3story-balcony-mat.glb · 5,204 tris · 2.16×4.21×2.51 · 75 KB
+- [3Story Base](https://models.codelove.in/models/q-buildings-3story-base/) — https://models.codelove.in/library/q-buildings/3story-base.glb · 2,422 tris · 2.16×4.08×2.17 · 36 KB
+- [3Story Slim](https://models.codelove.in/models/q-buildings-3story-slim/) — https://models.codelove.in/library/q-buildings/3story-slim.glb · 3,716 tris · 1.12×3.99×2.15 · 51 KB
+- [3Story Slim Base](https://models.codelove.in/models/q-buildings-3story-slim-base/) — https://models.codelove.in/library/q-buildings/3story-slim-base.glb · 3,124 tris · 1.12×3.86×2.15 · 44 KB
+- [3Story Slim Mat](https://models.codelove.in/models/q-buildings-3story-slim-mat/) — https://models.codelove.in/library/q-buildings/3story-slim-mat.glb · 3,716 tris · 1.12×3.99×2.15 · 59 KB
+- [3Story Small](https://models.codelove.in/models/q-buildings-3story-small/) — https://models.codelove.in/library/q-buildings/3story-small.glb · 3,352 tris · 1.91×3.85×1.98 · 44 KB
+- [3Story Small Mat](https://models.codelove.in/models/q-buildings-3story-small-mat/) — https://models.codelove.in/library/q-buildings/3story-small-mat.glb · 3,352 tris · 1.91×3.85×1.98 · 52 KB
+- [4Story](https://models.codelove.in/models/q-buildings-4story/) — https://models.codelove.in/library/q-buildings/4story.glb · 6,862 tris · 2.42×5.09×2.53 · 84 KB
+- [4Story Center](https://models.codelove.in/models/q-buildings-4story-center/) — https://models.codelove.in/library/q-buildings/4story-center.glb · 6,314 tris · 2.42×5.09×2.53 · 79 KB
+- [4Story Center Base](https://models.codelove.in/models/q-buildings-4story-center-base/) — https://models.codelove.in/library/q-buildings/4story-center-base.glb · 3,574 tris · 2.42×4.96×2.53 · 50 KB
+- [4Story Center Mat](https://models.codelove.in/models/q-buildings-4story-center-mat/) — https://models.codelove.in/library/q-buildings/4story-center-mat.glb · 6,314 tris · 2.42×5.09×2.53 · 85 KB
+- [4Story Mat](https://models.codelove.in/models/q-buildings-4story-mat/) — https://models.codelove.in/library/q-buildings/4story-mat.glb · 6,862 tris · 2.42×5.09×2.53 · 90 KB
+- [4Story Wide 2Doors](https://models.codelove.in/models/q-buildings-4story-wide-2doors/) — https://models.codelove.in/library/q-buildings/4story-wide-2doors.glb · 13,564 tris · 6.83×5.15×2.7 · 151 KB
+- [4Story Wide 2Doors Base](https://models.codelove.in/models/q-buildings-4story-wide-2doors-base/) — https://models.codelove.in/library/q-buildings/4story-wide-2doors-base.glb · 5,344 tris · 6.83×5×2.15 · 70 KB
+- [4Story Wide 2Doors Mat](https://models.codelove.in/models/q-buildings-4story-wide-2doors-mat/) — https://models.codelove.in/library/q-buildings/4story-wide-2doors-mat.glb · 13,564 tris · 6.83×5.15×2.7 · 157 KB
+- [4Story Wide 2Doors Roof](https://models.codelove.in/models/q-buildings-4story-wide-2doors-roof/) — https://models.codelove.in/library/q-buildings/4story-wide-2doors-roof.glb · 12,638 tris · 6.83×5.68×2.7 · 138 KB
+- [4Story Wide 2Doors Roof Mat](https://models.codelove.in/models/q-buildings-4story-wide-2doors-roof-mat/) — https://models.codelove.in/library/q-buildings/4story-wide-2doors-roof-mat.glb · 12,638 tris · 6.83×5.68×2.7 · 142 KB
+- [6Story Stack](https://models.codelove.in/models/q-buildings-6story-stack/) — https://models.codelove.in/library/q-buildings/6story-stack.glb · 6,118 tris · 2.16×7.8×2.5 · 74 KB
+- [6Story Stack Mat](https://models.codelove.in/models/q-buildings-6story-stack-mat/) — https://models.codelove.in/library/q-buildings/6story-stack-mat.glb · 6,118 tris · 2.16×7.8×2.5 · 82 KB
+- [AC Unit](https://models.codelove.in/models/q-buildings-ac-unit/) — https://models.codelove.in/library/q-buildings/ac-unit.glb · 48 tris · 0.28×0.18×0.18 · 3 KB
+- [AC Unitx4](https://models.codelove.in/models/q-buildings-ac-unitx4/) — https://models.codelove.in/library/q-buildings/ac-unitx4.glb · 192 tris · 0.6×0.18×0.41 · 5 KB
+- [Balcony](https://models.codelove.in/models/q-buildings-balcony/) — https://models.codelove.in/library/q-buildings/balcony.glb · 176 tris · 0.83×0.27×0.47 · 5 KB
+- [Bricks Half](https://models.codelove.in/models/q-buildings-bricks-half/) — https://models.codelove.in/library/q-buildings/bricks-half.glb · 10 tris · 0.12×0.14×0.14 · 3 KB
+- [Bricks Large](https://models.codelove.in/models/q-buildings-bricks-large/) — https://models.codelove.in/library/q-buildings/bricks-large.glb · 242 tris · 2.06×0.43×0.14 · 7 KB
+- [Bricks Left Straight](https://models.codelove.in/models/q-buildings-bricks-left-straight/) — https://models.codelove.in/library/q-buildings/bricks-left-straight.glb · 90 tris · 0.79×0.43×0.14 · 4 KB
+- [Bricks Right Straight](https://models.codelove.in/models/q-buildings-bricks-right-straight/) — https://models.codelove.in/library/q-buildings/bricks-right-straight.glb · 102 tris · 0.8×0.43×0.14 · 4 KB
+- [Bricks Single](https://models.codelove.in/models/q-buildings-bricks-single/) — https://models.codelove.in/library/q-buildings/bricks-single.glb · 10 tris · 0.24×0.15×0.14 · 3 KB
+- [Bricks Small](https://models.codelove.in/models/q-buildings-bricks-small/) — https://models.codelove.in/library/q-buildings/bricks-small.glb · 60 tris · 0.61×0.43×0.14 · 4 KB
+- [Casino Sign](https://models.codelove.in/models/q-buildings-casino-sign/) — https://models.codelove.in/library/q-buildings/casino-sign.glb · 644 tris · 3.66×0.68×0.14 · 11 KB
+- [Door Double](https://models.codelove.in/models/q-buildings-door-double/) — https://models.codelove.in/library/q-buildings/door-double.glb · 332 tris · 0.75×0.97×0.12 · 6 KB
+- [Door Window](https://models.codelove.in/models/q-buildings-door-window/) — https://models.codelove.in/library/q-buildings/door-window.glb · 420 tris · 0.44×0.92×0.06 · 6 KB
+- [Door Window2](https://models.codelove.in/models/q-buildings-door-window2/) — https://models.codelove.in/library/q-buildings/door-window2.glb · 114 tris · 0.44×0.91×0.05 · 4 KB
+- [Door1](https://models.codelove.in/models/q-buildings-door1/) — https://models.codelove.in/library/q-buildings/door1.glb · 156 tris · 0.44×0.92×0.04 · 4 KB
+- [Door2](https://models.codelove.in/models/q-buildings-door2/) — https://models.codelove.in/library/q-buildings/door2.glb · 194 tris · 0.4×0.92×0.03 · 6 KB
+- [Door3](https://models.codelove.in/models/q-buildings-door3/) — https://models.codelove.in/library/q-buildings/door3.glb · 212 tris · 0.44×0.92×0.04 · 5 KB
+- [Door4](https://models.codelove.in/models/q-buildings-door4/) — https://models.codelove.in/library/q-buildings/door4.glb · 114 tris · 0.44×0.92×0.05 · 4 KB
+- [Door5](https://models.codelove.in/models/q-buildings-door5/) — https://models.codelove.in/library/q-buildings/door5.glb · 156 tris · 0.44×0.92×0.04 · 4 KB
+- [Pipe L](https://models.codelove.in/models/q-buildings-pipe-l/) — https://models.codelove.in/library/q-buildings/pipe-l.glb · 104 tris · 0.85×0.1×0.31 · 4 KB
+- [Pipe Straight](https://models.codelove.in/models/q-buildings-pipe-straight/) — https://models.codelove.in/library/q-buildings/pipe-straight.glb · 68 tris · 1.51×0.1×0.06 · 4 KB
+- [Pipe Straight Short](https://models.codelove.in/models/q-buildings-pipe-straight-short/) — https://models.codelove.in/library/q-buildings/pipe-straight-short.glb · 68 tris · 0.63×0.1×0.06 · 4 KB
+- [Sign Bakery](https://models.codelove.in/models/q-buildings-sign-bakery/) — https://models.codelove.in/library/q-buildings/sign-bakery.glb · 1,350 tris · 2.18×0.81×0.11 · 15 KB
+- [Sign Barbershop](https://models.codelove.in/models/q-buildings-sign-barbershop/) — https://models.codelove.in/library/q-buildings/sign-barbershop.glb · 1,206 tris · 2.01×0.22×0.05 · 14 KB
+- [Sign Bookshop](https://models.codelove.in/models/q-buildings-sign-bookshop/) — https://models.codelove.in/library/q-buildings/sign-bookshop.glb · 2,184 tris · 1.83×0.74×0.34 · 23 KB
+- [Sign Hardware](https://models.codelove.in/models/q-buildings-sign-hardware/) — https://models.codelove.in/library/q-buildings/sign-hardware.glb · 1,080 tris · 2.17×0.76×0.1 · 14 KB
+- [Sign Pharmacy](https://models.codelove.in/models/q-buildings-sign-pharmacy/) — https://models.codelove.in/library/q-buildings/sign-pharmacy.glb · 928 tris · 2.13×0.43×0.07 · 11 KB
+- [Staircase](https://models.codelove.in/models/q-buildings-staircase/) — https://models.codelove.in/library/q-buildings/staircase.glb · 30 tris · 0.85×0.18×0.48 · 3 KB
+- [Stairs Roof](https://models.codelove.in/models/q-buildings-stairs-roof/) — https://models.codelove.in/library/q-buildings/stairs-roof.glb · 106 tris · 0.85×1.17×0.95 · 4 KB
+- [Window](https://models.codelove.in/models/q-buildings-window/) — https://models.codelove.in/library/q-buildings/window.glb · 124 tris · 0.3×0.35×0.06 · 4 KB
+- [Window Double](https://models.codelove.in/models/q-buildings-window-double/) — https://models.codelove.in/library/q-buildings/window-double.glb · 176 tris · 0.3×0.47×0.06 · 4 KB
+- [Window Double Roof](https://models.codelove.in/models/q-buildings-window-double-roof/) — https://models.codelove.in/library/q-buildings/window-double-roof.glb · 232 tris · 0.36×0.59×0.18 · 5 KB
+- [Window Roof](https://models.codelove.in/models/q-buildings-window-roof/) — https://models.codelove.in/library/q-buildings/window-roof.glb · 180 tris · 0.36×0.49×0.22 · 5 KB

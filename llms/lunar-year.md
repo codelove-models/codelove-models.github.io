@@ -1,6 +1,6 @@
 # Lunar Year — 52 free 3D models (Buildings 17, Furniture 5, Nature 2, Props 28)
 
-> Part of models.codelove.in (https://models.codelove.in/), 6,792 free 3D models. License: CC0 1.0 — public domain — No attribution required.
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC0 1.0 — public domain — No attribution required.
 
 - Collection page: https://models.codelove.in/models/collection/lunar-year/
 - Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/lunar-year.json)

@@ -1,6 +1,6 @@
 # Christmas — 40 free 3D models (Buildings 13, Furniture 3, Nature 1, Trees 2, Props 21)
 
-> Part of models.codelove.in (https://models.codelove.in/), 6,792 free 3D models. License: CC0 1.0 — public domain — No attribution required.
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: CC0 1.0 — public domain — No attribution required.
 
 - Collection page: https://models.codelove.in/models/collection/christmas/
 - Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/christmas.json)

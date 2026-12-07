@@ -1,6 +1,6 @@
 # Rigged Adults — 40 free 3D models (Characters)
 
-> Part of models.codelove.in (https://models.codelove.in/), 6,792 free 3D models. License: MIT License — Keep the included license file with the model when you ship or share it.
+> Part of models.codelove.in (https://models.codelove.in/), 8,715 free 3D models. License: MIT License — Keep the included license file with the model when you ship or share it.
 
 - Collection page: https://models.codelove.in/models/collection/rigged-adults/
 - Whole collection as one .zip: https://models.codelove.in/packs/ (file list: https://models.codelove.in/data/packs/rigged-adults.json)
